@@ -1,0 +1,388 @@
+[
+ {
+  "question": "Who studied the problem of fading gradients in a thesis written in German in 1991?",
+  "article": "Long short-term memory",
+  "answer": "Sepp Hochreiter's 1991 German diploma thesis analyzed the vanishing gradient problem",
+  "key": [
+   "Hochreiter"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Which company owns the trademark on the name of the tree ensemble method?",
+  "article": "Random forest",
+  "answer": "registered \"Random Forests\" as a trademark in 2006 (as of 2019, owned by Minitab, Inc.)",
+  "key": [
+   "Minitab"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "In Google's word vector method, which variant guesses the neighbouring words from the middle word?",
+  "article": "Word2Vec",
+  "answer": "In the continuous skip-gram architecture, the model uses the current word to predict the surrounding window of context words.",
+  "key": [
+   "skip-gram"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "What goes wrong when an image generator trained against a critic only produces a few kinds of output?",
+  "article": "Generative adversarial network",
+  "answer": "GANs often suffer from mode collapse where they fail to generalize properly, missing entire modes from the input data.",
+  "key": [
+   "mode collapse"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Why can parts of a network that uses the ramp activation function stop learning?",
+  "article": "Rectified linear unit",
+  "answer": "In some cases, large numbers of neurons in a network can become stuck in dead states",
+  "key": [
+   "dead",
+   "dying"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Who first came up with the usual clustering algorithm with k centres, and what was it for?",
+  "article": "K-means clustering",
+  "answer": "The standard algorithm was first proposed by Stuart Lloyd of Bell Labs in 1957 as a technique for pulse-code modulation",
+  "key": [
+   "Lloyd"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Which PhD dissertation led to the proof that the 1989 action-value learning method converges?",
+  "article": "Q-learning",
+  "answer": "A convergence proof was presented by Watkins and Peter Dayan in 1992, building on Watkins' doctoral dissertation, Learning from Delayed Rewards.",
+  "key": [
+   "Learning from Delayed Rewards"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "How much were the lawyers fined for citing court cases that a chatbot made up?",
+  "article": "Hallucination (artificial intelligence)",
+  "answer": "Kevin Castel dismissed the Mata case and issued a $5,000 fine to Schwartz and another lawyer",
+  "key": [
+   "5,000",
+   "5000"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Who first published the modern way of computing gradients layer by layer, and under what name?",
+  "article": "Backpropagation",
+  "answer": "Modern backpropagation was first published by Seppo Linnainmaa as \"reverse mode of automatic differentiation\"",
+  "key": [
+   "Linnainmaa"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "What share of the tokens are hidden during BERT's pre-training?",
+  "article": "BERT (language model)",
+  "answer": "In masked language modeling, 15% of tokens would be randomly selected for masked-prediction task",
+  "key": [
+   "15%",
+   "15 percent"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "How many parameters does the denoising network of Stability AI's 2022 image generator have?",
+  "article": "Diffusion model",
+  "answer": "Stable Diffusion (2022–08), released by Stability AI, consists of a denoising latent diffusion model (860 million parameters)",
+  "key": [
+   "860 million"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Which graph-based index does best in recent tests of nearest neighbour search?",
+  "article": "Vector database",
+  "answer": "In recent benchmarks, HNSW-based implementations have been among the best performers.",
+  "key": [
+   "HNSW",
+   "Hierarchical Navigable Small World"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "What was the title of the first paper on principal components?",
+  "article": "Principal component analysis",
+  "answer": "Pearson's original paper was entitled \"On Lines and Planes of Closest Fit to Systems of Points in Space\"",
+  "key": [
+   "On Lines and Planes of Closest Fit"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Which convolutional network from 1998 became a standard baseline for vision?",
+  "article": "Convolutional neural network",
+  "answer": "The largest variant was published in 1998, It came to be named \"LeNet-5\", and became a commonly used baseline in computer vision.",
+  "key": [
+   "LeNet"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "How is the scoring model in human-feedback training taught to tell good answers from bad ones?",
+  "article": "Reinforcement learning from human feedback",
+  "answer": "The reward model is first trained in a supervised manner to predict if a response to a given prompt is good (high reward) or bad (low reward) based on ranking data collected from human annotators.",
+  "key": [
+   "rank",
+   "compar",
+   "preference"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "When does splitting the data into k folds become the same as leaving out one example at a time?",
+  "article": "Cross-validation (statistics)",
+  "answer": "When k = n (the number of observations), k-fold cross-validation is equivalent to leave-one-out cross-validation.",
+  "key": [
+   "k = n",
+   "k=n",
+   "number of observations",
+   "number of data points",
+   "number of samples"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "How do benchmarks decide if a predicted box around an object counts as correct?",
+  "article": "Object detection",
+  "answer": "For object localization, true positive is often measured by the thresholded intersection over union.",
+  "key": [
+   "intersection over union",
+   "IoU"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Which company holds the patent on randomly switching off neurons during training?",
+  "article": "Dropout (neural networks)",
+  "answer": "Google currently holds the patent for the dropout technique.",
+  "key": [
+   "Google"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "On what date was the paper that introduced the attention-only architecture put on arXiv?",
+  "article": "Transformer (deep learning)",
+  "answer": "submitted to arXiv on 2017-06-12",
+  "key": [
+   "2017-06-12",
+   "12 June 2017",
+   "June 12, 2017",
+   "June 2017"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Where was the idea of a generator and a discriminator competing first developed, and when?",
+  "article": "Generative adversarial network",
+  "answer": "The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014.",
+  "key": [
+   "Montréal",
+   "Montreal"
+  ],
+  "set": "AI2"
+ },
+ {
+  "question": "Which team won the one-million-dollar prize for movie recommendations in 2009?",
+  "article": "Machine learning",
+  "answer": "A joint team made up of researchers from AT&T Labs-Research in collaboration with the teams Big Chaos and Pragmatic Theory built an ensemble model to win the Grand Prize in 2009 for $1 million.",
+  "key": [
+   "AT&T",
+   "Big Chaos",
+   "Pragmatic Theory",
+   "BellKor"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Who introduced the earliest stochastic approximation methods, and in what year?",
+  "article": "Stochastic gradient descent",
+  "answer": "In 1951, Herbert Robbins and Sutton Monro introduced the earliest stochastic approximation methods",
+  "key": [
+   "Robbins"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",
+  "article": "Linear regression",
+  "answer": "was performed by Legendre (1805) and Gauss (1809) for the prediction of planetary movement.",
+  "key": [
+   "Legendre",
+   "Gauss"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which older method from 1936 is the S-shaped-curve classifier an alternative to?",
+  "article": "Logistic regression",
+  "answer": "Logistic regression is an alternative to Fisher's 1936 method, linear discriminant analysis.",
+  "key": [
+   "linear discriminant analysis",
+   "Fisher"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "How early were Bayesian methods used to filter e-mail?",
+  "article": "Naive Bayes classifier",
+  "answer": "Bayesian algorithms were used for email filtering as early as 1996.",
+  "key": [
+   "1996"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?",
+  "article": "Support vector machine",
+  "answer": "The \"soft margin\" incarnation, as is commonly used in software packages, was proposed by Corinna Cortes and Vapnik in 1993 and published in 1995.",
+  "key": [
+   "Cortes"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which two tree-building algorithms were invented independently in the 1970s?",
+  "article": "Decision tree learning",
+  "answer": "ID3 and CART were invented independently at around the same time (between 1970 and 1980)",
+  "key": [
+   "ID3",
+   "CART"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "What was the first working method for training very deep networks, and where was it published?",
+  "article": "Neural network (machine learning)",
+  "answer": "The first working deep learning algorithm was the group method of data handling, a method to train arbitrarily deep neural networks, published by Alexey Ivakhnenko and Valentin Lapa in the Soviet Union (1965).",
+  "key": [
+   "group method of data handling",
+   "Ivakhnenko"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",
+  "article": "Deep learning",
+  "answer": "Frank Rosenblatt (1958) proposed the perceptron, an MLP with 3 layers: an input layer, a hidden layer with randomized weights that did not learn, and an output layer.",
+  "key": [
+   "hidden layer"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?",
+  "article": "Autoencoder",
+  "answer": "(Oja, 1982) noted that PCA is equivalent to a neural network with one hidden layer with identity activation function.",
+  "key": [
+   "Oja"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?",
+  "article": "Transfer learning",
+  "answer": "In 1976, Bozinovski and Fulgosi published a paper addressing transfer learning in neural network training.",
+  "key": [
+   "Bozinovski"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which 1990 paper brought a probability-based approach to translating between languages?",
+  "article": "Natural language processing",
+  "answer": "described in the 1990 paper A Statistical Approach to Machine Translation.",
+  "key": [
+   "Statistical Approach to Machine Translation"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Who said that a word is known by the company it keeps?",
+  "article": "Word embedding",
+  "answer": "The underlying idea that \"a word is characterized by the company it keeps\" was proposed in a 1957 article by John Rupert Firth",
+  "key": [
+   "Firth"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "How many parameters did the model OpenAI released in May 2020 have?",
+  "article": "Generative pre-trained transformer",
+  "answer": "On May 28, 2020, OpenAI introduced GPT-3, a model with 175 billion parameters",
+  "key": [
+   "175 billion"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "How much did it cost to train Google's 540-billion-parameter language model in 2022?",
+  "article": "Large language model",
+  "answer": "a 540-billion-parameter model) in 2022 cost $8 million",
+  "key": [
+   "8 million"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which phrase was the Collins Dictionary word of the year in 2025?",
+  "article": "Prompt engineering",
+  "answer": "In 2025, \"vibe coding\" was the Collins Dictionary word of the year.",
+  "key": [
+   "vibe coding"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "How did the 2014 sequence-to-sequence translation model store the input sentence?",
+  "article": "Attention (machine learning)",
+  "answer": "In machine translation, the seq2seq model, as it was proposed in 2014, would encode an input text into a fixed-length vector",
+  "key": [
+   "fixed-length",
+   "fixed length",
+   "fixed-size",
+   "fixed size"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Who first suggested Markov random fields for images?",
+  "article": "Image segmentation",
+  "answer": "The application of Markov random fields (MRF) for images was suggested in early 1984 by Geman and Geman.",
+  "key": [
+   "Geman"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",
+  "article": "Rectified linear unit",
+  "answer": "Leaky ReLU (2014) allows a small, positive gradient when the unit is inactive",
+  "key": [
+   "Leaky"
+  ],
+  "set": "new"
+ },
+ {
+  "question": "Which two products did OpenAI train with human feedback in 2022?",
+  "article": "Reinforcement learning",
+  "answer": "OpenAI used RLHF to train InstructGPT, released in January 2022, and ChatGPT, released in November 2022.",
+  "key": [
+   "InstructGPT",
+   "ChatGPT"
+  ],
+  "set": "new"
+ }
+]

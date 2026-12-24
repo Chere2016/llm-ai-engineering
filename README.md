@@ -8,6 +8,7 @@ The fourth track of my path to becoming a machine learning, computer vision and 
 |---|---|---|
 | [01. Reliable structured output from LLMs](01-llm-structured-output) | JSON extraction from reviews checked by Pydantic with retries, streaming, token and cost logging, and a local model (Qwen3 4B on Ollama) compared with Gemini 3.1 Flash-Lite over 3 prompt styles | 300 of 300 answers valid; 96% sentiment accuracy for both, the 2 misses being doubtful labels; Gemini's slowest 5% took 6 to 17 s against under 0.9 s locally |
 | [02. Semantic search: embeddings, chunk sizes and a vector database](02-embeddings-semantic-search) | 50 Wikipedia articles chunked at 200, 500 and 1,000 tokens, embedded with MiniLM and Qwen3-Embedding 0.6B, stored in Qdrant, and scored on 20 test questions | Qwen3-Embedding found the answer in the top 5 for 85–90% of questions at every chunk size; MiniLM reached 45–60% and got worse with longer chunks, because it silently cuts off 97–99% of them |
+| [03. A RAG chat app with citations and refusals](03-rag-app) | Answers from 50 Wikipedia articles with Qwen3 4B, citing its sources; hybrid search (BM25 + embeddings with RRF) and a reranker; a score gate and prompt rules for "I don't know"; a Gradio chat that shows the sources | 39 of 40 answers correct with valid citations; all 10 out-of-scope questions refused; the answer passage in the top 5 for 95% of questions (80% with embeddings alone) and ranked first for 75% (42.5%) |
 
 ## Run a lab
 
@@ -15,4 +16,4 @@ Each lab folder runs on its own. You need [uv](https://docs.astral.sh/uv/getting
 
 ## Tools
 
-Python, Ollama, Google Gen AI SDK, Pydantic, sentence-transformers, Qdrant, pandas, matplotlib, pytest, GitHub Actions and uv.
+Python, Ollama, Google Gen AI SDK, Pydantic, sentence-transformers, Qdrant, rank-bm25, Gradio, pandas, matplotlib, pytest, GitHub Actions and uv.

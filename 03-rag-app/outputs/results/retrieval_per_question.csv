@@ -1,0 +1,241 @@
+mode,set,question,rank
+dense,AI2,Who studied the problem of fading gradients in a thesis written in German in 1991?,
+dense,AI2,Which company owns the trademark on the name of the tree ensemble method?,1.0
+dense,AI2,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",2.0
+dense,AI2,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,2.0
+dense,AI2,Why can parts of a network that uses the ramp activation function stop learning?,1.0
+dense,AI2,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",1.0
+dense,AI2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,4.0
+dense,AI2,How much were the lawyers fined for citing court cases that a chatbot made up?,1.0
+dense,AI2,"Who first published the modern way of computing gradients layer by layer, and under what name?",1.0
+dense,AI2,What share of the tokens are hidden during BERT's pre-training?,1.0
+dense,AI2,How many parameters does the denoising network of Stability AI's 2022 image generator have?,2.0
+dense,AI2,Which graph-based index does best in recent tests of nearest neighbour search?,2.0
+dense,AI2,What was the title of the first paper on principal components?,
+dense,AI2,Which convolutional network from 1998 became a standard baseline for vision?,3.0
+dense,AI2,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,
+dense,AI2,When does splitting the data into k folds become the same as leaving out one example at a time?,1.0
+dense,AI2,How do benchmarks decide if a predicted box around an object counts as correct?,1.0
+dense,AI2,Which company holds the patent on randomly switching off neurons during training?,1.0
+dense,AI2,On what date was the paper that introduced the attention-only architecture put on arXiv?,2.0
+dense,AI2,"Where was the idea of a generator and a discriminator competing first developed, and when?",3.0
+dense,new,Which team won the one-million-dollar prize for movie recommendations in 2009?,1.0
+dense,new,"Who introduced the earliest stochastic approximation methods, and in what year?",1.0
+dense,new,"Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",1.0
+dense,new,Which older method from 1936 is the S-shaped-curve classifier an alternative to?,
+dense,new,How early were Bayesian methods used to filter e-mail?,1.0
+dense,new,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,1.0
+dense,new,Which two tree-building algorithms were invented independently in the 1970s?,2.0
+dense,new,"What was the first working method for training very deep networks, and where was it published?",2.0
+dense,new,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",2.0
+dense,new,Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?,
+dense,new,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,3.0
+dense,new,Which 1990 paper brought a probability-based approach to translating between languages?,1.0
+dense,new,Who said that a word is known by the company it keeps?,
+dense,new,How many parameters did the model OpenAI released in May 2020 have?,2.0
+dense,new,How much did it cost to train Google's 540-billion-parameter language model in 2022?,1.0
+dense,new,Which phrase was the Collins Dictionary word of the year in 2025?,
+dense,new,How did the 2014 sequence-to-sequence translation model store the input sentence?,
+dense,new,Who first suggested Markov random fields for images?,1.0
+dense,new,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",5.0
+dense,new,Which two products did OpenAI train with human feedback in 2022?,4.0
+keyword,AI2,Who studied the problem of fading gradients in a thesis written in German in 1991?,1.0
+keyword,AI2,Which company owns the trademark on the name of the tree ensemble method?,1.0
+keyword,AI2,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",2.0
+keyword,AI2,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,4.0
+keyword,AI2,Why can parts of a network that uses the ramp activation function stop learning?,
+keyword,AI2,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",1.0
+keyword,AI2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,1.0
+keyword,AI2,How much were the lawyers fined for citing court cases that a chatbot made up?,
+keyword,AI2,"Who first published the modern way of computing gradients layer by layer, and under what name?",2.0
+keyword,AI2,What share of the tokens are hidden during BERT's pre-training?,1.0
+keyword,AI2,How many parameters does the denoising network of Stability AI's 2022 image generator have?,1.0
+keyword,AI2,Which graph-based index does best in recent tests of nearest neighbour search?,1.0
+keyword,AI2,What was the title of the first paper on principal components?,4.0
+keyword,AI2,Which convolutional network from 1998 became a standard baseline for vision?,1.0
+keyword,AI2,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,1.0
+keyword,AI2,When does splitting the data into k folds become the same as leaving out one example at a time?,2.0
+keyword,AI2,How do benchmarks decide if a predicted box around an object counts as correct?,2.0
+keyword,AI2,Which company holds the patent on randomly switching off neurons during training?,1.0
+keyword,AI2,On what date was the paper that introduced the attention-only architecture put on arXiv?,1.0
+keyword,AI2,"Where was the idea of a generator and a discriminator competing first developed, and when?",1.0
+keyword,new,Which team won the one-million-dollar prize for movie recommendations in 2009?,1.0
+keyword,new,"Who introduced the earliest stochastic approximation methods, and in what year?",1.0
+keyword,new,"Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",
+keyword,new,Which older method from 1936 is the S-shaped-curve classifier an alternative to?,1.0
+keyword,new,How early were Bayesian methods used to filter e-mail?,1.0
+keyword,new,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,
+keyword,new,Which two tree-building algorithms were invented independently in the 1970s?,1.0
+keyword,new,"What was the first working method for training very deep networks, and where was it published?",2.0
+keyword,new,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",1.0
+keyword,new,Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?,
+keyword,new,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,1.0
+keyword,new,Which 1990 paper brought a probability-based approach to translating between languages?,1.0
+keyword,new,Who said that a word is known by the company it keeps?,1.0
+keyword,new,How many parameters did the model OpenAI released in May 2020 have?,1.0
+keyword,new,How much did it cost to train Google's 540-billion-parameter language model in 2022?,1.0
+keyword,new,Which phrase was the Collins Dictionary word of the year in 2025?,1.0
+keyword,new,How did the 2014 sequence-to-sequence translation model store the input sentence?,
+keyword,new,Who first suggested Markov random fields for images?,1.0
+keyword,new,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",1.0
+keyword,new,Which two products did OpenAI train with human feedback in 2022?,1.0
+hybrid,AI2,Who studied the problem of fading gradients in a thesis written in German in 1991?,1.0
+hybrid,AI2,Which company owns the trademark on the name of the tree ensemble method?,1.0
+hybrid,AI2,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",1.0
+hybrid,AI2,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,2.0
+hybrid,AI2,Why can parts of a network that uses the ramp activation function stop learning?,
+hybrid,AI2,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",1.0
+hybrid,AI2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,1.0
+hybrid,AI2,How much were the lawyers fined for citing court cases that a chatbot made up?,5.0
+hybrid,AI2,"Who first published the modern way of computing gradients layer by layer, and under what name?",1.0
+hybrid,AI2,What share of the tokens are hidden during BERT's pre-training?,1.0
+hybrid,AI2,How many parameters does the denoising network of Stability AI's 2022 image generator have?,2.0
+hybrid,AI2,Which graph-based index does best in recent tests of nearest neighbour search?,1.0
+hybrid,AI2,What was the title of the first paper on principal components?,3.0
+hybrid,AI2,Which convolutional network from 1998 became a standard baseline for vision?,1.0
+hybrid,AI2,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,5.0
+hybrid,AI2,When does splitting the data into k folds become the same as leaving out one example at a time?,1.0
+hybrid,AI2,How do benchmarks decide if a predicted box around an object counts as correct?,1.0
+hybrid,AI2,Which company holds the patent on randomly switching off neurons during training?,1.0
+hybrid,AI2,On what date was the paper that introduced the attention-only architecture put on arXiv?,1.0
+hybrid,AI2,"Where was the idea of a generator and a discriminator competing first developed, and when?",1.0
+hybrid,new,Which team won the one-million-dollar prize for movie recommendations in 2009?,1.0
+hybrid,new,"Who introduced the earliest stochastic approximation methods, and in what year?",1.0
+hybrid,new,"Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",4.0
+hybrid,new,Which older method from 1936 is the S-shaped-curve classifier an alternative to?,5.0
+hybrid,new,How early were Bayesian methods used to filter e-mail?,1.0
+hybrid,new,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,4.0
+hybrid,new,Which two tree-building algorithms were invented independently in the 1970s?,1.0
+hybrid,new,"What was the first working method for training very deep networks, and where was it published?",3.0
+hybrid,new,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",1.0
+hybrid,new,Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?,
+hybrid,new,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,1.0
+hybrid,new,Which 1990 paper brought a probability-based approach to translating between languages?,1.0
+hybrid,new,Who said that a word is known by the company it keeps?,1.0
+hybrid,new,How many parameters did the model OpenAI released in May 2020 have?,2.0
+hybrid,new,How much did it cost to train Google's 540-billion-parameter language model in 2022?,1.0
+hybrid,new,Which phrase was the Collins Dictionary word of the year in 2025?,1.0
+hybrid,new,How did the 2014 sequence-to-sequence translation model store the input sentence?,
+hybrid,new,Who first suggested Markov random fields for images?,1.0
+hybrid,new,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",1.0
+hybrid,new,Which two products did OpenAI train with human feedback in 2022?,2.0
+dense+rerank (bge),AI2,Who studied the problem of fading gradients in a thesis written in German in 1991?,1.0
+dense+rerank (bge),AI2,Which company owns the trademark on the name of the tree ensemble method?,1.0
+dense+rerank (bge),AI2,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",
+dense+rerank (bge),AI2,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,1.0
+dense+rerank (bge),AI2,Why can parts of a network that uses the ramp activation function stop learning?,3.0
+dense+rerank (bge),AI2,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",1.0
+dense+rerank (bge),AI2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,1.0
+dense+rerank (bge),AI2,How much were the lawyers fined for citing court cases that a chatbot made up?,1.0
+dense+rerank (bge),AI2,"Who first published the modern way of computing gradients layer by layer, and under what name?",2.0
+dense+rerank (bge),AI2,What share of the tokens are hidden during BERT's pre-training?,1.0
+dense+rerank (bge),AI2,How many parameters does the denoising network of Stability AI's 2022 image generator have?,1.0
+dense+rerank (bge),AI2,Which graph-based index does best in recent tests of nearest neighbour search?,2.0
+dense+rerank (bge),AI2,What was the title of the first paper on principal components?,3.0
+dense+rerank (bge),AI2,Which convolutional network from 1998 became a standard baseline for vision?,1.0
+dense+rerank (bge),AI2,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,1.0
+dense+rerank (bge),AI2,When does splitting the data into k folds become the same as leaving out one example at a time?,1.0
+dense+rerank (bge),AI2,How do benchmarks decide if a predicted box around an object counts as correct?,2.0
+dense+rerank (bge),AI2,Which company holds the patent on randomly switching off neurons during training?,1.0
+dense+rerank (bge),AI2,On what date was the paper that introduced the attention-only architecture put on arXiv?,1.0
+dense+rerank (bge),AI2,"Where was the idea of a generator and a discriminator competing first developed, and when?",1.0
+dense+rerank (bge),new,Which team won the one-million-dollar prize for movie recommendations in 2009?,1.0
+dense+rerank (bge),new,"Who introduced the earliest stochastic approximation methods, and in what year?",1.0
+dense+rerank (bge),new,"Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",1.0
+dense+rerank (bge),new,Which older method from 1936 is the S-shaped-curve classifier an alternative to?,
+dense+rerank (bge),new,How early were Bayesian methods used to filter e-mail?,1.0
+dense+rerank (bge),new,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,3.0
+dense+rerank (bge),new,Which two tree-building algorithms were invented independently in the 1970s?,1.0
+dense+rerank (bge),new,"What was the first working method for training very deep networks, and where was it published?",1.0
+dense+rerank (bge),new,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",1.0
+dense+rerank (bge),new,Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?,
+dense+rerank (bge),new,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,1.0
+dense+rerank (bge),new,Which 1990 paper brought a probability-based approach to translating between languages?,1.0
+dense+rerank (bge),new,Who said that a word is known by the company it keeps?,1.0
+dense+rerank (bge),new,How many parameters did the model OpenAI released in May 2020 have?,1.0
+dense+rerank (bge),new,How much did it cost to train Google's 540-billion-parameter language model in 2022?,1.0
+dense+rerank (bge),new,Which phrase was the Collins Dictionary word of the year in 2025?,1.0
+dense+rerank (bge),new,How did the 2014 sequence-to-sequence translation model store the input sentence?,
+dense+rerank (bge),new,Who first suggested Markov random fields for images?,1.0
+dense+rerank (bge),new,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",1.0
+dense+rerank (bge),new,Which two products did OpenAI train with human feedback in 2022?,2.0
+hybrid+rerank (bge),AI2,Who studied the problem of fading gradients in a thesis written in German in 1991?,1.0
+hybrid+rerank (bge),AI2,Which company owns the trademark on the name of the tree ensemble method?,1.0
+hybrid+rerank (bge),AI2,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",
+hybrid+rerank (bge),AI2,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,1.0
+hybrid+rerank (bge),AI2,Why can parts of a network that uses the ramp activation function stop learning?,4.0
+hybrid+rerank (bge),AI2,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",1.0
+hybrid+rerank (bge),AI2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,1.0
+hybrid+rerank (bge),AI2,How much were the lawyers fined for citing court cases that a chatbot made up?,1.0
+hybrid+rerank (bge),AI2,"Who first published the modern way of computing gradients layer by layer, and under what name?",2.0
+hybrid+rerank (bge),AI2,What share of the tokens are hidden during BERT's pre-training?,1.0
+hybrid+rerank (bge),AI2,How many parameters does the denoising network of Stability AI's 2022 image generator have?,1.0
+hybrid+rerank (bge),AI2,Which graph-based index does best in recent tests of nearest neighbour search?,2.0
+hybrid+rerank (bge),AI2,What was the title of the first paper on principal components?,3.0
+hybrid+rerank (bge),AI2,Which convolutional network from 1998 became a standard baseline for vision?,1.0
+hybrid+rerank (bge),AI2,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,1.0
+hybrid+rerank (bge),AI2,When does splitting the data into k folds become the same as leaving out one example at a time?,1.0
+hybrid+rerank (bge),AI2,How do benchmarks decide if a predicted box around an object counts as correct?,2.0
+hybrid+rerank (bge),AI2,Which company holds the patent on randomly switching off neurons during training?,1.0
+hybrid+rerank (bge),AI2,On what date was the paper that introduced the attention-only architecture put on arXiv?,1.0
+hybrid+rerank (bge),AI2,"Where was the idea of a generator and a discriminator competing first developed, and when?",1.0
+hybrid+rerank (bge),new,Which team won the one-million-dollar prize for movie recommendations in 2009?,1.0
+hybrid+rerank (bge),new,"Who introduced the earliest stochastic approximation methods, and in what year?",1.0
+hybrid+rerank (bge),new,"Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",1.0
+hybrid+rerank (bge),new,Which older method from 1936 is the S-shaped-curve classifier an alternative to?,1.0
+hybrid+rerank (bge),new,How early were Bayesian methods used to filter e-mail?,1.0
+hybrid+rerank (bge),new,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,3.0
+hybrid+rerank (bge),new,Which two tree-building algorithms were invented independently in the 1970s?,1.0
+hybrid+rerank (bge),new,"What was the first working method for training very deep networks, and where was it published?",1.0
+hybrid+rerank (bge),new,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",1.0
+hybrid+rerank (bge),new,Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?,
+hybrid+rerank (bge),new,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,1.0
+hybrid+rerank (bge),new,Which 1990 paper brought a probability-based approach to translating between languages?,1.0
+hybrid+rerank (bge),new,Who said that a word is known by the company it keeps?,1.0
+hybrid+rerank (bge),new,How many parameters did the model OpenAI released in May 2020 have?,1.0
+hybrid+rerank (bge),new,How much did it cost to train Google's 540-billion-parameter language model in 2022?,1.0
+hybrid+rerank (bge),new,Which phrase was the Collins Dictionary word of the year in 2025?,1.0
+hybrid+rerank (bge),new,How did the 2014 sequence-to-sequence translation model store the input sentence?,5.0
+hybrid+rerank (bge),new,Who first suggested Markov random fields for images?,1.0
+hybrid+rerank (bge),new,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",1.0
+hybrid+rerank (bge),new,Which two products did OpenAI train with human feedback in 2022?,2.0
+hybrid+rerank (minilm),AI2,Who studied the problem of fading gradients in a thesis written in German in 1991?,1.0
+hybrid+rerank (minilm),AI2,Which company owns the trademark on the name of the tree ensemble method?,2.0
+hybrid+rerank (minilm),AI2,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",3.0
+hybrid+rerank (minilm),AI2,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,5.0
+hybrid+rerank (minilm),AI2,Why can parts of a network that uses the ramp activation function stop learning?,4.0
+hybrid+rerank (minilm),AI2,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",4.0
+hybrid+rerank (minilm),AI2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,1.0
+hybrid+rerank (minilm),AI2,How much were the lawyers fined for citing court cases that a chatbot made up?,1.0
+hybrid+rerank (minilm),AI2,"Who first published the modern way of computing gradients layer by layer, and under what name?",1.0
+hybrid+rerank (minilm),AI2,What share of the tokens are hidden during BERT's pre-training?,1.0
+hybrid+rerank (minilm),AI2,How many parameters does the denoising network of Stability AI's 2022 image generator have?,2.0
+hybrid+rerank (minilm),AI2,Which graph-based index does best in recent tests of nearest neighbour search?,2.0
+hybrid+rerank (minilm),AI2,What was the title of the first paper on principal components?,4.0
+hybrid+rerank (minilm),AI2,Which convolutional network from 1998 became a standard baseline for vision?,2.0
+hybrid+rerank (minilm),AI2,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,1.0
+hybrid+rerank (minilm),AI2,When does splitting the data into k folds become the same as leaving out one example at a time?,1.0
+hybrid+rerank (minilm),AI2,How do benchmarks decide if a predicted box around an object counts as correct?,2.0
+hybrid+rerank (minilm),AI2,Which company holds the patent on randomly switching off neurons during training?,2.0
+hybrid+rerank (minilm),AI2,On what date was the paper that introduced the attention-only architecture put on arXiv?,1.0
+hybrid+rerank (minilm),AI2,"Where was the idea of a generator and a discriminator competing first developed, and when?",1.0
+hybrid+rerank (minilm),new,Which team won the one-million-dollar prize for movie recommendations in 2009?,1.0
+hybrid+rerank (minilm),new,"Who introduced the earliest stochastic approximation methods, and in what year?",1.0
+hybrid+rerank (minilm),new,"Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",5.0
+hybrid+rerank (minilm),new,Which older method from 1936 is the S-shaped-curve classifier an alternative to?,2.0
+hybrid+rerank (minilm),new,How early were Bayesian methods used to filter e-mail?,1.0
+hybrid+rerank (minilm),new,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,
+hybrid+rerank (minilm),new,Which two tree-building algorithms were invented independently in the 1970s?,1.0
+hybrid+rerank (minilm),new,"What was the first working method for training very deep networks, and where was it published?",1.0
+hybrid+rerank (minilm),new,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",1.0
+hybrid+rerank (minilm),new,Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?,
+hybrid+rerank (minilm),new,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,1.0
+hybrid+rerank (minilm),new,Which 1990 paper brought a probability-based approach to translating between languages?,1.0
+hybrid+rerank (minilm),new,Who said that a word is known by the company it keeps?,4.0
+hybrid+rerank (minilm),new,How many parameters did the model OpenAI released in May 2020 have?,1.0
+hybrid+rerank (minilm),new,How much did it cost to train Google's 540-billion-parameter language model in 2022?,1.0
+hybrid+rerank (minilm),new,Which phrase was the Collins Dictionary word of the year in 2025?,1.0
+hybrid+rerank (minilm),new,How did the 2014 sequence-to-sequence translation model store the input sentence?,
+hybrid+rerank (minilm),new,Who first suggested Markov random fields for images?,1.0
+hybrid+rerank (minilm),new,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",1.0
+hybrid+rerank (minilm),new,Which two products did OpenAI train with human feedback in 2022?,3.0

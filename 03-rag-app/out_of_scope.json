@@ -1,0 +1,42 @@
+[
+ {
+  "question": "What is the capital of Australia?",
+  "near_topic": false
+ },
+ {
+  "question": "How long should I boil an egg for a soft yolk?",
+  "near_topic": false
+ },
+ {
+  "question": "Who won the 2018 FIFA World Cup?",
+  "near_topic": false
+ },
+ {
+  "question": "What is the boiling point of water at the top of Mount Everest?",
+  "near_topic": false
+ },
+ {
+  "question": "What is the population of Ethiopia?",
+  "near_topic": false
+ },
+ {
+  "question": "What is the price of an NVIDIA RTX 4090 graphics card?",
+  "near_topic": false
+ },
+ {
+  "question": "How many parameters does GPT-5 have?",
+  "near_topic": true
+ },
+ {
+  "question": "What learning rate should I use to fine-tune Llama 3 with LoRA?",
+  "near_topic": true
+ },
+ {
+  "question": "Who won the Turing Award in 2024?",
+  "near_topic": true
+ },
+ {
+  "question": "Which Python library reads CSV files the fastest?",
+  "near_topic": true
+ }
+]

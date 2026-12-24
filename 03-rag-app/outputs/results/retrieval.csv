@@ -1,0 +1,7 @@
+mode,hit_rate_at_5,hit_rate_at_1,mrr,hit_rate_at_5_first_20
+dense,0.8,0.425,0.58,0.85
+keyword,0.85,0.675,0.75,0.9
+hybrid,0.925,0.65,0.7441666666666666,0.95
+dense+rerank (bge),0.9,0.725,0.8,0.95
+hybrid+rerank (bge),0.95,0.75,0.8279166666666666,0.95
+hybrid+rerank (minilm),0.925,0.55,0.6891666666666667,1.0

@@ -1,0 +1,38 @@
+# basic facts about the project
+[project]
+name = "rag-app"
+version = "0.1.0"
+description = "A RAG chat over 50 Wikipedia articles: citations, refusals, hybrid search and a reranker, all measured"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # embedding model and reranker (run on the GPU)
+    "sentence-transformers>=5.1",
+    # the vector database, used in local mode (no server)
+    "qdrant-client>=1.15",
+    # BM25 keyword search
+    "rank-bm25>=0.2.2",
+    # the Python client for Ollama, which runs the local language model
+    "ollama>=0.6",
+    # the chat web page
+    "gradio>=5.0",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14", "playwright>=1.50"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
