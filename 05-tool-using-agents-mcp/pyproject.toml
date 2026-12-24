@@ -1,0 +1,37 @@
+# basic facts about the project
+[project]
+name = "tool-using-agents"
+version = "0.1.0"
+description = "A hand-written agent loop with tools (calculator, Wikipedia, RAG search), guardrails, an MCP server, and 20 measured multi-step tasks"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # the local model (tool calling through Ollama) and the API model (Gemini function calling)
+    "ollama>=0.6",
+    "google-genai>=1.50",
+    # the Model Context Protocol SDK: our RAG search as a server other AI apps can use
+    "mcp>=1.20",
+    # the RAG search from the earlier labs
+    "sentence-transformers>=5.1",
+    "qdrant-client>=1.15",
+    "rank-bm25>=0.2.2",
+    "pydantic>=2.10",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

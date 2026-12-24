@@ -1,0 +1,13 @@
+model,id,cause,what happened
+Qwen3 4B,2,skipped a tool,"Found 540 and 175 billion, then divided in its head instead of calling the calculator: 3.07 (right: 3.09)."
+Qwen3 4B,5,skipped a tool,Said no tool had information on the Mata v. Avianca case without searching; the articles have it.
+Qwen3 4B,7,made up a fact,Wikipedia search returned the wrong pages; it then wrote birthplaces from memory: Bengio 'born in Canada' (he was born in Paris).
+Qwen3 4B,8,wrong tool,"Searched Wikipedia for 'dropout patent' and got a TV series, 'The Dropout'; never tried the article search, which has the answer."
+Qwen3 4B,10,search found nothing,Wikipedia returned no article for 'Seppo Linnainmaa nationality' three times; it gave up.
+Qwen3 4B,11,made up a fact,"Contradicted the task from memory: 'Pearson did not invent PCA, Hotelling did in 1933'."
+Qwen3 4B,14,wrong tool,"Searched Wikipedia for the trademark owner (got a magazine), gave up and never tried to save the note."
+Qwen3 4B,16,wrong tool,Same Wikipedia search as task 14; never tried the article search.
+Qwen3 4B,19,wrong tool,"Searched Wikipedia for Firth's article, got the actor Colin Firth, and invented '1987'."
+Gemini 3.1 Flash-Lite,7,search found the wrong pages,"Wikipedia search kept returning the general Turing Award page, CERN and Peter Higgs; it reached the 8-step limit."
+Gemini 3.1 Flash-Lite,9,search found the wrong pages,'Yoshua Bengio birth date' returned another scientist; it sent the same search again and the repeated-call guardrail stopped it.
+Gemini 3.1 Flash-Lite,16,search found the wrong pages,"Found Minitab in the articles, then 6 Wikipedia searches for its founding year returned other pages; 8-step limit."

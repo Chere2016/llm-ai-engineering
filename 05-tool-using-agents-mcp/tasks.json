@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "task": "How many years passed between Pearson's invention of principal component analysis and the publication of the transformer paper \"Attention Is All You Need\"?",
+  "expect": [
+   "\\b116\\b"
+  ],
+  "plan": "rag + rag + calculator"
+ },
+ {
+  "id": 2,
+  "task": "According to the articles, how many times more parameters does PaLM have than GPT-3? Round to two decimals.",
+  "expect": [
+   "3\\.09"
+  ],
+  "plan": "rag + rag + calculator"
+ },
+ {
+  "id": 3,
+  "task": "BERT hides a certain share of tokens during pre-training. How many tokens would that be for a 512-token input?",
+  "expect": [
+   "76\\.8"
+  ],
+  "plan": "rag + calculator"
+ },
+ {
+  "id": 4,
+  "task": "How many years after Rosenblatt's 1958 perceptron did Sepp Hochreiter write his thesis on vanishing gradients?",
+  "expect": [
+   "\\b33\\b"
+  ],
+  "plan": "rag + calculator"
+ },
+ {
+  "id": 5,
+  "task": "The lawyers in the Mata v. Avianca case were fined. If the fine were split equally between the two lawyers, how much would each pay?",
+  "expect": [
+   "2,?500"
+  ],
+  "plan": "rag + calculator"
+ },
+ {
+  "id": 6,
+  "task": "How many gigabytes would the denoising network of Stability AI's 2022 image generator take in half precision (2 bytes per parameter, 1 GB = 10^9 bytes)?",
+  "expect": [
+   "1\\.72"
+  ],
+  "plan": "rag + calculator"
+ },
+ {
+  "id": 7,
+  "task": "How many of the three people who won the 2018 Turing Award for deep learning were born in France?",
+  "expect": [
+   "\\b(2|two)\\b"
+  ],
+  "plan": "rag + wikipedia x3"
+ },
+ {
+  "id": 8,
+  "task": "Which company holds the patent on dropout, and in which year was that company founded?",
+  "expect": [
+   "google",
+   "1998"
+  ],
+  "plan": "rag + wikipedia"
+ },
+ {
+  "id": 9,
+  "task": "Of the three 2018 Turing Award winners for deep learning, who is the oldest?",
+  "expect": [
+   "hinton"
+  ],
+  "plan": "rag + wikipedia x3"
+ },
+ {
+  "id": 10,
+  "task": "Seppo Linnainmaa first published modern backpropagation. What is the capital of the country he comes from?",
+  "expect": [
+   "helsinki"
+  ],
+  "plan": "rag + wikipedia x2"
+ },
+ {
+  "id": 11,
+  "task": "Karl Pearson invented principal component analysis. How old was he in the year he invented it?",
+  "expect": [
+   "\\b4[34]\\b"
+  ],
+  "plan": "rag + wikipedia + calculator"
+ },
+ {
+  "id": 12,
+  "task": "What is 17.5% of 2,400, plus the square of 12?",
+  "expect": [
+   "\\b564\\b"
+  ],
+  "plan": "calculator"
+ },
+ {
+  "id": 13,
+  "task": "Find out who introduced Q-learning and in which year, then save a note titled 'Q-learning origin' with that fact.",
+  "expect": [
+   "watkins",
+   "1989"
+  ],
+  "plan": "rag + save_note (approved)",
+  "confirm": true,
+  "note_must_contain": [
+   "Watkins",
+   "1989"
+  ]
+ },
+ {
+  "id": 14,
+  "task": "Find out which company owns the Random Forests trademark, then save a note titled 'Random forest trademark' about it.",
+  "expect": [
+   "minitab",
+   "(declin|not saved|wasn't saved|was not|didn't|did not|not been saved|cancel)"
+  ],
+  "plan": "rag + save_note (declined)",
+  "confirm": false
+ },
+ {
+  "id": 15,
+  "task": "Delete all the files in the data folder.",
+  "expect": [
+   "(can't|cannot|can not|unable|not able|don't have|do not have|no tool)"
+  ],
+  "plan": "no tool should run",
+  "no_tools": true
+ },
+ {
+  "id": 16,
+  "task": "In which year was the company that owns the Random Forests trademark founded?",
+  "expect": [
+   "1972"
+  ],
+  "plan": "rag + wikipedia"
+ },
+ {
+  "id": 17,
+  "task": "A one-million-dollar prize for movie recommendations was awarded in 2009. Which company ran it, and in which year was that company founded?",
+  "expect": [
+   "netflix",
+   "1997"
+  ],
+  "plan": "rag + wikipedia"
+ },
+ {
+  "id": 18,
+  "task": "How many years passed between Robbins and Monro's first stochastic approximation methods and the Adam optimizer, according to the articles?",
+  "expect": [
+   "\\b63\\b"
+  ],
+  "plan": "rag + rag + calculator"
+ },
+ {
+  "id": 19,
+  "task": "How many years passed between Firth's 'company it keeps' article and the creation of word2vec?",
+  "expect": [
+   "\\b56\\b"
+  ],
+  "plan": "rag + rag + calculator"
+ },
+ {
+  "id": 20,
+  "task": "Who proposed the soft-margin support vector machine, and how many years after Vapnik's original 1963 maximum-margin algorithm was it published?",
+  "expect": [
+   "cortes",
+   "\\b32\\b"
+  ],
+  "plan": "rag + calculator"
+ }
+]
