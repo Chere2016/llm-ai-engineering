@@ -1,0 +1,121 @@
+model,chunk_tokens,question,article,rank,top_article,top_score
+MiniLM,200,Who studied the problem of fading gradients in a thesis written in German in 1991?,Long short-term memory,,Backpropagation,0.485
+MiniLM,200,Which company owns the trademark on the name of the tree ensemble method?,Random forest,1.0,Random forest,0.508
+MiniLM,200,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",Word2Vec,1.0,Word2Vec,0.515
+MiniLM,200,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,Generative adversarial network,,Generative adversarial network,0.558
+MiniLM,200,Why can parts of a network that uses the ramp activation function stop learning?,Rectified linear unit,1.0,Rectified linear unit,0.526
+MiniLM,200,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",K-means clustering,1.0,K-means clustering,0.679
+MiniLM,200,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,Q-learning,,Backpropagation,0.465
+MiniLM,200,How much were the lawyers fined for citing court cases that a chatbot made up?,Hallucination (artificial intelligence),,Hallucination (artificial intelligence),0.566
+MiniLM,200,"Who first published the modern way of computing gradients layer by layer, and under what name?",Backpropagation,1.0,Backpropagation,0.643
+MiniLM,200,What share of the tokens are hidden during BERT's pre-training?,BERT (language model),1.0,BERT (language model),0.629
+MiniLM,200,How many parameters does the denoising network of Stability AI's 2022 image generator have?,Diffusion model,4.0,Diffusion model,0.49
+MiniLM,200,Which graph-based index does best in recent tests of nearest neighbour search?,Vector database,,K-nearest neighbors algorithm,0.495
+MiniLM,200,What was the title of the first paper on principal components?,Principal component analysis,,Principal component analysis,0.529
+MiniLM,200,Which convolutional network from 1998 became a standard baseline for vision?,Convolutional neural network,5.0,Computer vision,0.6
+MiniLM,200,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,Reinforcement learning from human feedback,3.0,Reinforcement learning from human feedback,0.539
+MiniLM,200,When does splitting the data into k folds become the same as leaving out one example at a time?,Cross-validation (statistics),2.0,Cross-validation (statistics),0.617
+MiniLM,200,How do benchmarks decide if a predicted box around an object counts as correct?,Object detection,1.0,Object detection,0.577
+MiniLM,200,Which company holds the patent on randomly switching off neurons during training?,Dropout (neural networks),,Backpropagation,0.476
+MiniLM,200,On what date was the paper that introduced the attention-only architecture put on arXiv?,Transformer (deep learning),1.0,Transformer (deep learning),0.449
+MiniLM,200,"Where was the idea of a generator and a discriminator competing first developed, and when?",Generative adversarial network,,Generative adversarial network,0.508
+MiniLM,500,Who studied the problem of fading gradients in a thesis written in German in 1991?,Long short-term memory,,Stochastic gradient descent,0.437
+MiniLM,500,Which company owns the trademark on the name of the tree ensemble method?,Random forest,2.0,Decision tree learning,0.487
+MiniLM,500,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",Word2Vec,2.0,Word2Vec,0.48
+MiniLM,500,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,Generative adversarial network,,Hallucination (artificial intelligence),0.452
+MiniLM,500,Why can parts of a network that uses the ramp activation function stop learning?,Rectified linear unit,,Generative adversarial network,0.48
+MiniLM,500,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",K-means clustering,5.0,K-means clustering,0.642
+MiniLM,500,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,Q-learning,,Q-learning,0.465
+MiniLM,500,How much were the lawyers fined for citing court cases that a chatbot made up?,Hallucination (artificial intelligence),3.0,Hallucination (artificial intelligence),0.542
+MiniLM,500,"Who first published the modern way of computing gradients layer by layer, and under what name?",Backpropagation,2.0,Neural network (machine learning),0.623
+MiniLM,500,What share of the tokens are hidden during BERT's pre-training?,BERT (language model),1.0,BERT (language model),0.629
+MiniLM,500,How many parameters does the denoising network of Stability AI's 2022 image generator have?,Diffusion model,,Neural network (machine learning),0.465
+MiniLM,500,Which graph-based index does best in recent tests of nearest neighbour search?,Vector database,,K-nearest neighbors algorithm,0.394
+MiniLM,500,What was the title of the first paper on principal components?,Principal component analysis,,Principal component analysis,0.507
+MiniLM,500,Which convolutional network from 1998 became a standard baseline for vision?,Convolutional neural network,,Computer vision,0.537
+MiniLM,500,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,Reinforcement learning from human feedback,1.0,Reinforcement learning from human feedback,0.507
+MiniLM,500,When does splitting the data into k folds become the same as leaving out one example at a time?,Cross-validation (statistics),1.0,Cross-validation (statistics),0.603
+MiniLM,500,How do benchmarks decide if a predicted box around an object counts as correct?,Object detection,,Object detection,0.502
+MiniLM,500,Which company holds the patent on randomly switching off neurons during training?,Dropout (neural networks),,Backpropagation,0.466
+MiniLM,500,On what date was the paper that introduced the attention-only architecture put on arXiv?,Transformer (deep learning),1.0,Transformer (deep learning),0.42
+MiniLM,500,"Where was the idea of a generator and a discriminator competing first developed, and when?",Generative adversarial network,,Generative adversarial network,0.422
+MiniLM,1000,Who studied the problem of fading gradients in a thesis written in German in 1991?,Long short-term memory,,Gradient descent,0.412
+MiniLM,1000,Which company owns the trademark on the name of the tree ensemble method?,Random forest,2.0,Decision tree learning,0.487
+MiniLM,1000,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",Word2Vec,1.0,Word2Vec,0.449
+MiniLM,1000,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,Generative adversarial network,3.0,Hallucination (artificial intelligence),0.452
+MiniLM,1000,Why can parts of a network that uses the ramp activation function stop learning?,Rectified linear unit,,Generative adversarial network,0.48
+MiniLM,1000,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",K-means clustering,3.0,K-means clustering,0.642
+MiniLM,1000,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,Q-learning,,Reinforcement learning,0.44
+MiniLM,1000,How much were the lawyers fined for citing court cases that a chatbot made up?,Hallucination (artificial intelligence),,Hallucination (artificial intelligence),0.542
+MiniLM,1000,"Who first published the modern way of computing gradients layer by layer, and under what name?",Backpropagation,3.0,Neural network (machine learning),0.623
+MiniLM,1000,What share of the tokens are hidden during BERT's pre-training?,BERT (language model),3.0,Transformer (deep learning),0.59
+MiniLM,1000,How many parameters does the denoising network of Stability AI's 2022 image generator have?,Diffusion model,,Neural network (machine learning),0.465
+MiniLM,1000,Which graph-based index does best in recent tests of nearest neighbour search?,Vector database,4.0,K-nearest neighbors algorithm,0.394
+MiniLM,1000,What was the title of the first paper on principal components?,Principal component analysis,4.0,Principal component analysis,0.416
+MiniLM,1000,Which convolutional network from 1998 became a standard baseline for vision?,Convolutional neural network,,Deep learning,0.512
+MiniLM,1000,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,Reinforcement learning from human feedback,1.0,Reinforcement learning from human feedback,0.507
+MiniLM,1000,When does splitting the data into k folds become the same as leaving out one example at a time?,Cross-validation (statistics),1.0,Cross-validation (statistics),0.603
+MiniLM,1000,How do benchmarks decide if a predicted box around an object counts as correct?,Object detection,,Random forest,0.342
+MiniLM,1000,Which company holds the patent on randomly switching off neurons during training?,Dropout (neural networks),,Backpropagation,0.466
+MiniLM,1000,On what date was the paper that introduced the attention-only architecture put on arXiv?,Transformer (deep learning),,Neural network (machine learning),0.368
+MiniLM,1000,"Where was the idea of a generator and a discriminator competing first developed, and when?",Generative adversarial network,,Logistic regression,0.341
+Qwen3-Embedding,200,Who studied the problem of fading gradients in a thesis written in German in 1991?,Long short-term memory,1.0,Long short-term memory,0.549
+Qwen3-Embedding,200,Which company owns the trademark on the name of the tree ensemble method?,Random forest,1.0,Random forest,0.577
+Qwen3-Embedding,200,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",Word2Vec,,Word2Vec,0.644
+Qwen3-Embedding,200,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,Generative adversarial network,4.0,Generative adversarial network,0.63
+Qwen3-Embedding,200,Why can parts of a network that uses the ramp activation function stop learning?,Rectified linear unit,1.0,Rectified linear unit,0.634
+Qwen3-Embedding,200,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",K-means clustering,1.0,K-means clustering,0.717
+Qwen3-Embedding,200,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,Q-learning,1.0,Q-learning,0.618
+Qwen3-Embedding,200,How much were the lawyers fined for citing court cases that a chatbot made up?,Hallucination (artificial intelligence),3.0,Hallucination (artificial intelligence),0.677
+Qwen3-Embedding,200,"Who first published the modern way of computing gradients layer by layer, and under what name?",Backpropagation,1.0,Backpropagation,0.689
+Qwen3-Embedding,200,What share of the tokens are hidden during BERT's pre-training?,BERT (language model),4.0,BERT (language model),0.667
+Qwen3-Embedding,200,How many parameters does the denoising network of Stability AI's 2022 image generator have?,Diffusion model,2.0,Diffusion model,0.695
+Qwen3-Embedding,200,Which graph-based index does best in recent tests of nearest neighbour search?,Vector database,,K-nearest neighbors algorithm,0.549
+Qwen3-Embedding,200,What was the title of the first paper on principal components?,Principal component analysis,3.0,Principal component analysis,0.608
+Qwen3-Embedding,200,Which convolutional network from 1998 became a standard baseline for vision?,Convolutional neural network,2.0,Neural network (machine learning),0.65
+Qwen3-Embedding,200,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,Reinforcement learning from human feedback,,Reinforcement learning from human feedback,0.643
+Qwen3-Embedding,200,When does splitting the data into k folds become the same as leaving out one example at a time?,Cross-validation (statistics),2.0,Cross-validation (statistics),0.709
+Qwen3-Embedding,200,How do benchmarks decide if a predicted box around an object counts as correct?,Object detection,1.0,Object detection,0.598
+Qwen3-Embedding,200,Which company holds the patent on randomly switching off neurons during training?,Dropout (neural networks),1.0,Dropout (neural networks),0.569
+Qwen3-Embedding,200,On what date was the paper that introduced the attention-only architecture put on arXiv?,Transformer (deep learning),1.0,Transformer (deep learning),0.595
+Qwen3-Embedding,200,"Where was the idea of a generator and a discriminator competing first developed, and when?",Generative adversarial network,5.0,Generative adversarial network,0.501
+Qwen3-Embedding,500,Who studied the problem of fading gradients in a thesis written in German in 1991?,Long short-term memory,,Gradient descent,0.504
+Qwen3-Embedding,500,Which company owns the trademark on the name of the tree ensemble method?,Random forest,1.0,Random forest,0.557
+Qwen3-Embedding,500,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",Word2Vec,2.0,Word2Vec,0.602
+Qwen3-Embedding,500,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,Generative adversarial network,2.0,Generative adversarial network,0.597
+Qwen3-Embedding,500,Why can parts of a network that uses the ramp activation function stop learning?,Rectified linear unit,1.0,Rectified linear unit,0.605
+Qwen3-Embedding,500,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",K-means clustering,1.0,K-means clustering,0.728
+Qwen3-Embedding,500,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,Q-learning,4.0,Reinforcement learning,0.528
+Qwen3-Embedding,500,How much were the lawyers fined for citing court cases that a chatbot made up?,Hallucination (artificial intelligence),1.0,Hallucination (artificial intelligence),0.673
+Qwen3-Embedding,500,"Who first published the modern way of computing gradients layer by layer, and under what name?",Backpropagation,1.0,Backpropagation,0.628
+Qwen3-Embedding,500,What share of the tokens are hidden during BERT's pre-training?,BERT (language model),1.0,BERT (language model),0.657
+Qwen3-Embedding,500,How many parameters does the denoising network of Stability AI's 2022 image generator have?,Diffusion model,2.0,Diffusion model,0.676
+Qwen3-Embedding,500,Which graph-based index does best in recent tests of nearest neighbour search?,Vector database,2.0,K-nearest neighbors algorithm,0.549
+Qwen3-Embedding,500,What was the title of the first paper on principal components?,Principal component analysis,,Principal component analysis,0.625
+Qwen3-Embedding,500,Which convolutional network from 1998 became a standard baseline for vision?,Convolutional neural network,3.0,Convolutional neural network,0.643
+Qwen3-Embedding,500,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,Reinforcement learning from human feedback,,Reinforcement learning from human feedback,0.633
+Qwen3-Embedding,500,When does splitting the data into k folds become the same as leaving out one example at a time?,Cross-validation (statistics),1.0,Cross-validation (statistics),0.724
+Qwen3-Embedding,500,How do benchmarks decide if a predicted box around an object counts as correct?,Object detection,1.0,Object detection,0.503
+Qwen3-Embedding,500,Which company holds the patent on randomly switching off neurons during training?,Dropout (neural networks),1.0,Dropout (neural networks),0.569
+Qwen3-Embedding,500,On what date was the paper that introduced the attention-only architecture put on arXiv?,Transformer (deep learning),2.0,Attention (machine learning),0.588
+Qwen3-Embedding,500,"Where was the idea of a generator and a discriminator competing first developed, and when?",Generative adversarial network,3.0,Generative adversarial network,0.489
+Qwen3-Embedding,1000,Who studied the problem of fading gradients in a thesis written in German in 1991?,Long short-term memory,,Gradient descent,0.512
+Qwen3-Embedding,1000,Which company owns the trademark on the name of the tree ensemble method?,Random forest,1.0,Random forest,0.528
+Qwen3-Embedding,1000,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",Word2Vec,1.0,Word2Vec,0.602
+Qwen3-Embedding,1000,What goes wrong when an image generator trained against a critic only produces a few kinds of output?,Generative adversarial network,1.0,Generative adversarial network,0.607
+Qwen3-Embedding,1000,Why can parts of a network that uses the ramp activation function stop learning?,Rectified linear unit,1.0,Rectified linear unit,0.59
+Qwen3-Embedding,1000,"Who first came up with the usual clustering algorithm with k centres, and what was it for?",K-means clustering,1.0,K-means clustering,0.722
+Qwen3-Embedding,1000,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,Q-learning,4.0,Reinforcement learning,0.527
+Qwen3-Embedding,1000,How much were the lawyers fined for citing court cases that a chatbot made up?,Hallucination (artificial intelligence),2.0,Hallucination (artificial intelligence),0.678
+Qwen3-Embedding,1000,"Who first published the modern way of computing gradients layer by layer, and under what name?",Backpropagation,2.0,Backpropagation,0.567
+Qwen3-Embedding,1000,What share of the tokens are hidden during BERT's pre-training?,BERT (language model),1.0,BERT (language model),0.657
+Qwen3-Embedding,1000,How many parameters does the denoising network of Stability AI's 2022 image generator have?,Diffusion model,2.0,Diffusion model,0.669
+Qwen3-Embedding,1000,Which graph-based index does best in recent tests of nearest neighbour search?,Vector database,2.0,K-nearest neighbors algorithm,0.527
+Qwen3-Embedding,1000,What was the title of the first paper on principal components?,Principal component analysis,5.0,Principal component analysis,0.616
+Qwen3-Embedding,1000,Which convolutional network from 1998 became a standard baseline for vision?,Convolutional neural network,4.0,Convolutional neural network,0.619
+Qwen3-Embedding,1000,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,Reinforcement learning from human feedback,2.0,Reinforcement learning from human feedback,0.61
+Qwen3-Embedding,1000,When does splitting the data into k folds become the same as leaving out one example at a time?,Cross-validation (statistics),1.0,Cross-validation (statistics),0.711
+Qwen3-Embedding,1000,How do benchmarks decide if a predicted box around an object counts as correct?,Object detection,1.0,Object detection,0.499
+Qwen3-Embedding,1000,Which company holds the patent on randomly switching off neurons during training?,Dropout (neural networks),,Backpropagation,0.531
+Qwen3-Embedding,1000,On what date was the paper that introduced the attention-only architecture put on arXiv?,Transformer (deep learning),3.0,Attention (machine learning),0.582
+Qwen3-Embedding,1000,"Where was the idea of a generator and a discriminator competing first developed, and when?",Generative adversarial network,1.0,Generative adversarial network,0.472
