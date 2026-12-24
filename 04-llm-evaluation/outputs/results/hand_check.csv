@@ -1,0 +1,21 @@
+version,question,human_faithful,note
+v1,"In Google's word vector method, which variant guesses the neighbouring words from the middle word?",False,"'This is because skip-gram focuses on predicting a target word based on its context' describes CBOW, the other variant; no source says it"
+v1,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,True,"source 1: a convergence proof by Watkins and Dayan in 1992, building on the dissertation"
+v1,How is the scoring model in human-feedback training taught to tell good answers from bad ones?,False,"'like/dislike' feedback is said of KTO in source 2, not of the reward model"
+v1,Who said that a word is known by the company it keeps?,True,stated in source 1
+v1,Which two products did OpenAI train with human feedback in 2022?,True,source 2: OpenAI used RLHF to train InstructGPT (January 2022) and ChatGPT (November 2022)
+v1,"Why does batch normalization help training, according to newer research?",True,source 1 says batch norm makes training faster and more stable; the answer cites source 5 instead
+v2,Which PhD dissertation led to the proof that the 1989 action-value learning method converges?,True,stated in source 1
+v2,What share of the tokens are hidden during BERT's pre-training?,True,stated in source 4
+v2,Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?,True,stated in source 3
+v2,Who said that a word is known by the company it keeps?,True,stated in source 1
+v2,"Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",True,"source 1: Leaky ReLU (2014) allows a small, positive gradient"
+v2,"Why does batch normalization help training, according to newer research?",True,source 1 says faster and more stable; the answer cites source 5 instead
+v2,Which techniques reduce overfitting?,False,"'regularization techniques such as dropout add a penalty term': source 4 says this of regularization, not of dropout"
+v2,How much did it cost to train Google's 540-billion-parameter language model in 2022?,True,stated in source 1
+v2,"What parts make up an LSTM unit, and what do they do?",True,stated in source 1
+v2,Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?,True,stated in source 1
+v2,Why can parts of a network that uses the ramp activation function stop learning?,True,stated in source 4
+v2,What was the title of the first paper on principal components?,True,stated in source 3
+v2,"What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",True,stated in source 1
+v2,Which 1990 paper brought a probability-based approach to translating between languages?,True,stated in source 1

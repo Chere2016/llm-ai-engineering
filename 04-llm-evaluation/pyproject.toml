@@ -1,0 +1,43 @@
+# basic facts about the project
+[project]
+name = "llm-evaluation"
+version = "0.1.0"
+description = "Evaluating a RAG app: faithfulness, relevance, correctness and retrieval recall, an LLM judge checked by hand, MLflow tracing, and one measured improvement"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # the RAG app from the previous lab: search, reranker and local model
+    "sentence-transformers>=5.1",
+    "qdrant-client>=1.15",
+    "rank-bm25>=0.2.2",
+    "ollama>=0.6",
+    # the judge model (Gemini) and checking its JSON answers
+    "google-genai>=1.50",
+    "pydantic>=2.10",
+    # evaluation runs and tracing of every request
+    "mlflow>=3.5",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "nbconvert",
+    "playwright>=1.66.1",  # only for the MLflow screenshot
+    "pytest>=8.3",
+    "ruff>=0.14",
+]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

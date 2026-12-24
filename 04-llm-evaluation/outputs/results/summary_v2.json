@@ -1,0 +1,14 @@
+{
+ "version": "v2",
+ "mlflow_run": "0692277486f54cf28538d75663870fc5",
+ "retrieval_recall": 0.96,
+ "gemini_faithfulness": 0.96,
+ "gemini_relevance": 1.0,
+ "gemini_correctness": 0.99,
+ "local_faithfulness": 0.9,
+ "local_relevance": 0.92,
+ "local_correctness": 0.91,
+ "seconds": 8.842,
+ "output_tokens": 40.9,
+ "explain_gemini_faithfulness": 0.8
+}

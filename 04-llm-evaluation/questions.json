@@ -1,0 +1,558 @@
+[
+ {
+  "question": "Who studied the problem of fading gradients in a thesis written in German in 1991?",
+  "article": "Long short-term memory",
+  "answer": "Sepp Hochreiter's 1991 German diploma thesis analyzed the vanishing gradient problem",
+  "key": [
+   "Hochreiter"
+  ],
+  "set": "AI2",
+  "reference": "Sepp Hochreiter, in his 1991 German diploma thesis, which analysed the vanishing gradient problem.",
+  "type": "fact"
+ },
+ {
+  "question": "Which company owns the trademark on the name of the tree ensemble method?",
+  "article": "Random forest",
+  "answer": "registered \"Random Forests\" as a trademark in 2006 (as of 2019, owned by Minitab, Inc.)",
+  "key": [
+   "Minitab"
+  ],
+  "set": "AI2",
+  "reference": "Minitab, Inc. owns the \"Random Forests\" trademark (registered by Breiman and Cutler in 2006).",
+  "type": "fact"
+ },
+ {
+  "question": "In Google's word vector method, which variant guesses the neighbouring words from the middle word?",
+  "article": "Word2Vec",
+  "answer": "In the continuous skip-gram architecture, the model uses the current word to predict the surrounding window of context words.",
+  "key": [
+   "skip-gram"
+  ],
+  "set": "AI2",
+  "reference": "The continuous skip-gram architecture, which uses the current word to predict the surrounding context words.",
+  "type": "fact"
+ },
+ {
+  "question": "What goes wrong when an image generator trained against a critic only produces a few kinds of output?",
+  "article": "Generative adversarial network",
+  "answer": "GANs often suffer from mode collapse where they fail to generalize properly, missing entire modes from the input data.",
+  "key": [
+   "mode collapse"
+  ],
+  "set": "AI2",
+  "reference": "Mode collapse: the GAN fails to generalise and misses whole modes of the data, producing only a few kinds of output.",
+  "type": "fact"
+ },
+ {
+  "question": "Why can parts of a network that uses the ramp activation function stop learning?",
+  "article": "Rectified linear unit",
+  "answer": "In some cases, large numbers of neurons in a network can become stuck in dead states",
+  "key": [
+   "dead",
+   "dying"
+  ],
+  "set": "AI2",
+  "reference": "Neurons can get stuck in a dead state (the dying ReLU problem), which reduces capacity and can halt learning.",
+  "type": "fact"
+ },
+ {
+  "question": "Who first came up with the usual clustering algorithm with k centres, and what was it for?",
+  "article": "K-means clustering",
+  "answer": "The standard algorithm was first proposed by Stuart Lloyd of Bell Labs in 1957 as a technique for pulse-code modulation",
+  "key": [
+   "Lloyd"
+  ],
+  "set": "AI2",
+  "reference": "Stuart Lloyd of Bell Labs, in 1957, as a technique for pulse-code modulation.",
+  "type": "fact"
+ },
+ {
+  "question": "Which PhD dissertation led to the proof that the 1989 action-value learning method converges?",
+  "article": "Q-learning",
+  "answer": "A convergence proof was presented by Watkins and Peter Dayan in 1992, building on Watkins' doctoral dissertation, Learning from Delayed Rewards.",
+  "key": [
+   "Learning from Delayed Rewards"
+  ],
+  "set": "AI2",
+  "reference": "Chris Watkins' doctoral dissertation, Learning from Delayed Rewards; Watkins and Dayan gave the convergence proof in 1992.",
+  "type": "fact"
+ },
+ {
+  "question": "How much were the lawyers fined for citing court cases that a chatbot made up?",
+  "article": "Hallucination (artificial intelligence)",
+  "answer": "Kevin Castel dismissed the Mata case and issued a $5,000 fine to Schwartz and another lawyer",
+  "key": [
+   "5,000",
+   "5000"
+  ],
+  "set": "AI2",
+  "reference": "$5,000, issued by Judge Kevin Castel in the Mata v. Avianca case.",
+  "type": "fact"
+ },
+ {
+  "question": "Who first published the modern way of computing gradients layer by layer, and under what name?",
+  "article": "Backpropagation",
+  "answer": "Modern backpropagation was first published by Seppo Linnainmaa as \"reverse mode of automatic differentiation\"",
+  "key": [
+   "Linnainmaa"
+  ],
+  "set": "AI2",
+  "reference": "Seppo Linnainmaa, as the \"reverse mode of automatic differentiation\" (in his 1970 master's thesis).",
+  "type": "fact"
+ },
+ {
+  "question": "What share of the tokens are hidden during BERT's pre-training?",
+  "article": "BERT (language model)",
+  "answer": "In masked language modeling, 15% of tokens would be randomly selected for masked-prediction task",
+  "key": [
+   "15%",
+   "15 percent"
+  ],
+  "set": "AI2",
+  "reference": "15% of the tokens are selected for the masked-prediction task.",
+  "type": "fact"
+ },
+ {
+  "question": "How many parameters does the denoising network of Stability AI's 2022 image generator have?",
+  "article": "Diffusion model",
+  "answer": "Stable Diffusion (2022–08), released by Stability AI, consists of a denoising latent diffusion model (860 million parameters)",
+  "key": [
+   "860 million"
+  ],
+  "set": "AI2",
+  "reference": "860 million parameters (Stable Diffusion's denoising latent diffusion model).",
+  "type": "fact"
+ },
+ {
+  "question": "Which graph-based index does best in recent tests of nearest neighbour search?",
+  "article": "Vector database",
+  "answer": "In recent benchmarks, HNSW-based implementations have been among the best performers.",
+  "key": [
+   "HNSW",
+   "Hierarchical Navigable Small World"
+  ],
+  "set": "AI2",
+  "reference": "HNSW (Hierarchical Navigable Small World) graphs.",
+  "type": "fact"
+ },
+ {
+  "question": "What was the title of the first paper on principal components?",
+  "article": "Principal component analysis",
+  "answer": "Pearson's original paper was entitled \"On Lines and Planes of Closest Fit to Systems of Points in Space\"",
+  "key": [
+   "On Lines and Planes of Closest Fit"
+  ],
+  "set": "AI2",
+  "reference": "\"On Lines and Planes of Closest Fit to Systems of Points in Space\" by Karl Pearson (1901).",
+  "type": "fact"
+ },
+ {
+  "question": "Which convolutional network from 1998 became a standard baseline for vision?",
+  "article": "Convolutional neural network",
+  "answer": "The largest variant was published in 1998, It came to be named \"LeNet-5\", and became a commonly used baseline in computer vision.",
+  "key": [
+   "LeNet"
+  ],
+  "set": "AI2",
+  "reference": "LeNet-5, published in 1998.",
+  "type": "fact"
+ },
+ {
+  "question": "How is the scoring model in human-feedback training taught to tell good answers from bad ones?",
+  "article": "Reinforcement learning from human feedback",
+  "answer": "The reward model is first trained in a supervised manner to predict if a response to a given prompt is good (high reward) or bad (low reward) based on ranking data collected from human annotators.",
+  "key": [
+   "rank",
+   "compar",
+   "preference"
+  ],
+  "set": "AI2",
+  "reference": "The reward model is trained in a supervised way to predict whether a response is good or bad, from rankings of responses made by human annotators.",
+  "type": "fact"
+ },
+ {
+  "question": "When does splitting the data into k folds become the same as leaving out one example at a time?",
+  "article": "Cross-validation (statistics)",
+  "answer": "When k = n (the number of observations), k-fold cross-validation is equivalent to leave-one-out cross-validation.",
+  "key": [
+   "k = n",
+   "k=n",
+   "number of observations",
+   "number of data points",
+   "number of samples"
+  ],
+  "set": "AI2",
+  "reference": "When k equals n, the number of observations, k-fold cross-validation is the same as leave-one-out cross-validation.",
+  "type": "fact"
+ },
+ {
+  "question": "How do benchmarks decide if a predicted box around an object counts as correct?",
+  "article": "Object detection",
+  "answer": "For object localization, true positive is often measured by the thresholded intersection over union.",
+  "key": [
+   "intersection over union",
+   "IoU"
+  ],
+  "set": "AI2",
+  "reference": "By the intersection over union (IoU) between the predicted and the true box, compared with a threshold.",
+  "type": "fact"
+ },
+ {
+  "question": "Which company holds the patent on randomly switching off neurons during training?",
+  "article": "Dropout (neural networks)",
+  "answer": "Google currently holds the patent for the dropout technique.",
+  "key": [
+   "Google"
+  ],
+  "set": "AI2",
+  "reference": "Google holds the patent for dropout.",
+  "type": "fact"
+ },
+ {
+  "question": "On what date was the paper that introduced the attention-only architecture put on arXiv?",
+  "article": "Transformer (deep learning)",
+  "answer": "submitted to arXiv on 2017-06-12",
+  "key": [
+   "2017-06-12",
+   "12 June 2017",
+   "June 12, 2017",
+   "June 2017"
+  ],
+  "set": "AI2",
+  "reference": "On 12 June 2017 (the paper \"Attention Is All You Need\").",
+  "type": "fact"
+ },
+ {
+  "question": "Where was the idea of a generator and a discriminator competing first developed, and when?",
+  "article": "Generative adversarial network",
+  "answer": "The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014.",
+  "key": [
+   "Montréal",
+   "Montreal"
+  ],
+  "set": "AI2",
+  "reference": "At Université de Montréal, in June 2014, by Ian Goodfellow and colleagues.",
+  "type": "fact"
+ },
+ {
+  "question": "Which team won the one-million-dollar prize for movie recommendations in 2009?",
+  "article": "Machine learning",
+  "answer": "A joint team made up of researchers from AT&T Labs-Research in collaboration with the teams Big Chaos and Pragmatic Theory built an ensemble model to win the Grand Prize in 2009 for $1 million.",
+  "key": [
+   "AT&T",
+   "Big Chaos",
+   "Pragmatic Theory",
+   "BellKor"
+  ],
+  "set": "new",
+  "reference": "A joint team of AT&T Labs-Research researchers with the teams Big Chaos and Pragmatic Theory (BellKor's Pragmatic Chaos).",
+  "type": "fact"
+ },
+ {
+  "question": "Who introduced the earliest stochastic approximation methods, and in what year?",
+  "article": "Stochastic gradient descent",
+  "answer": "In 1951, Herbert Robbins and Sutton Monro introduced the earliest stochastic approximation methods",
+  "key": [
+   "Robbins"
+  ],
+  "set": "new",
+  "reference": "Herbert Robbins and Sutton Monro, in 1951.",
+  "type": "fact"
+ },
+ {
+  "question": "Which two mathematicians first fitted straight lines by least squares, and what were they trying to predict?",
+  "article": "Linear regression",
+  "answer": "was performed by Legendre (1805) and Gauss (1809) for the prediction of planetary movement.",
+  "key": [
+   "Legendre",
+   "Gauss"
+  ],
+  "set": "new",
+  "reference": "Legendre (1805) and Gauss (1809), to predict planetary movement.",
+  "type": "fact"
+ },
+ {
+  "question": "Which older method from 1936 is the S-shaped-curve classifier an alternative to?",
+  "article": "Logistic regression",
+  "answer": "Logistic regression is an alternative to Fisher's 1936 method, linear discriminant analysis.",
+  "key": [
+   "linear discriminant analysis",
+   "Fisher"
+  ],
+  "set": "new",
+  "reference": "Fisher's linear discriminant analysis (1936).",
+  "type": "fact"
+ },
+ {
+  "question": "How early were Bayesian methods used to filter e-mail?",
+  "article": "Naive Bayes classifier",
+  "answer": "Bayesian algorithms were used for email filtering as early as 1996.",
+  "key": [
+   "1996"
+  ],
+  "set": "new",
+  "reference": "As early as 1996.",
+  "type": "fact"
+ },
+ {
+  "question": "Who proposed the version of the maximum-margin classifier that lets some points fall on the wrong side?",
+  "article": "Support vector machine",
+  "answer": "The \"soft margin\" incarnation, as is commonly used in software packages, was proposed by Corinna Cortes and Vapnik in 1993 and published in 1995.",
+  "key": [
+   "Cortes"
+  ],
+  "set": "new",
+  "reference": "Corinna Cortes and Vladimir Vapnik (proposed in 1993, published in 1995): the soft-margin SVM.",
+  "type": "fact"
+ },
+ {
+  "question": "Which two tree-building algorithms were invented independently in the 1970s?",
+  "article": "Decision tree learning",
+  "answer": "ID3 and CART were invented independently at around the same time (between 1970 and 1980)",
+  "key": [
+   "ID3",
+   "CART"
+  ],
+  "set": "new",
+  "reference": "ID3 and CART.",
+  "type": "fact"
+ },
+ {
+  "question": "What was the first working method for training very deep networks, and where was it published?",
+  "article": "Neural network (machine learning)",
+  "answer": "The first working deep learning algorithm was the group method of data handling, a method to train arbitrarily deep neural networks, published by Alexey Ivakhnenko and Valentin Lapa in the Soviet Union (1965).",
+  "key": [
+   "group method of data handling",
+   "Ivakhnenko"
+  ],
+  "set": "new",
+  "reference": "The group method of data handling, by Alexey Ivakhnenko and Valentin Lapa, published in the Soviet Union in 1965.",
+  "type": "fact"
+ },
+ {
+  "question": "What were the three layers of Rosenblatt's 1958 network, and which one did not learn?",
+  "article": "Deep learning",
+  "answer": "Frank Rosenblatt (1958) proposed the perceptron, an MLP with 3 layers: an input layer, a hidden layer with randomized weights that did not learn, and an output layer.",
+  "key": [
+   "hidden layer"
+  ],
+  "set": "new",
+  "reference": "An input layer, a hidden layer and an output layer; the hidden layer had random weights that did not learn.",
+  "type": "fact"
+ },
+ {
+  "question": "Who noticed that principal component analysis is the same as a network with one hidden layer and no non-linearity?",
+  "article": "Autoencoder",
+  "answer": "(Oja, 1982) noted that PCA is equivalent to a neural network with one hidden layer with identity activation function.",
+  "key": [
+   "Oja"
+  ],
+  "set": "new",
+  "reference": "Erkki Oja, in 1982.",
+  "type": "fact"
+ },
+ {
+  "question": "Who wrote the 1976 paper on reusing what a neural network learned on one task for another task?",
+  "article": "Transfer learning",
+  "answer": "In 1976, Bozinovski and Fulgosi published a paper addressing transfer learning in neural network training.",
+  "key": [
+   "Bozinovski"
+  ],
+  "set": "new",
+  "reference": "Bozinovski and Fulgosi.",
+  "type": "fact"
+ },
+ {
+  "question": "Which 1990 paper brought a probability-based approach to translating between languages?",
+  "article": "Natural language processing",
+  "answer": "described in the 1990 paper A Statistical Approach to Machine Translation.",
+  "key": [
+   "Statistical Approach to Machine Translation"
+  ],
+  "set": "new",
+  "reference": "\"A Statistical Approach to Machine Translation\" (Brown, Mercer and colleagues, 1990).",
+  "type": "fact"
+ },
+ {
+  "question": "Who said that a word is known by the company it keeps?",
+  "article": "Word embedding",
+  "answer": "The underlying idea that \"a word is characterized by the company it keeps\" was proposed in a 1957 article by John Rupert Firth",
+  "key": [
+   "Firth"
+  ],
+  "set": "new",
+  "reference": "John Rupert Firth, in a 1957 article.",
+  "type": "fact"
+ },
+ {
+  "question": "How many parameters did the model OpenAI released in May 2020 have?",
+  "article": "Generative pre-trained transformer",
+  "answer": "On May 28, 2020, OpenAI introduced GPT-3, a model with 175 billion parameters",
+  "key": [
+   "175 billion"
+  ],
+  "set": "new",
+  "reference": "175 billion parameters (GPT-3).",
+  "type": "fact"
+ },
+ {
+  "question": "How much did it cost to train Google's 540-billion-parameter language model in 2022?",
+  "article": "Large language model",
+  "answer": "a 540-billion-parameter model) in 2022 cost $8 million",
+  "key": [
+   "8 million"
+  ],
+  "set": "new",
+  "reference": "About $8 million (PaLM).",
+  "type": "fact"
+ },
+ {
+  "question": "Which phrase was the Collins Dictionary word of the year in 2025?",
+  "article": "Prompt engineering",
+  "answer": "In 2025, \"vibe coding\" was the Collins Dictionary word of the year.",
+  "key": [
+   "vibe coding"
+  ],
+  "set": "new",
+  "reference": "\"Vibe coding\".",
+  "type": "fact"
+ },
+ {
+  "question": "How did the 2014 sequence-to-sequence translation model store the input sentence?",
+  "article": "Attention (machine learning)",
+  "answer": "In machine translation, the seq2seq model, as it was proposed in 2014, would encode an input text into a fixed-length vector",
+  "key": [
+   "fixed-length",
+   "fixed length",
+   "fixed-size",
+   "fixed size"
+  ],
+  "set": "new",
+  "reference": "It encoded the whole input sentence into a single fixed-length vector, which the decoder then turned into the output.",
+  "type": "fact"
+ },
+ {
+  "question": "Who first suggested Markov random fields for images?",
+  "article": "Image segmentation",
+  "answer": "The application of Markov random fields (MRF) for images was suggested in early 1984 by Geman and Geman.",
+  "key": [
+   "Geman"
+  ],
+  "set": "new",
+  "reference": "Geman and Geman, in 1984.",
+  "type": "fact"
+ },
+ {
+  "question": "Which variant of the ramp activation keeps a small slope for negative inputs, and when did it appear?",
+  "article": "Rectified linear unit",
+  "answer": "Leaky ReLU (2014) allows a small, positive gradient when the unit is inactive",
+  "key": [
+   "Leaky"
+  ],
+  "set": "new",
+  "reference": "Leaky ReLU, from 2014.",
+  "type": "fact"
+ },
+ {
+  "question": "Which two products did OpenAI train with human feedback in 2022?",
+  "article": "Reinforcement learning",
+  "answer": "OpenAI used RLHF to train InstructGPT, released in January 2022, and ChatGPT, released in November 2022.",
+  "key": [
+   "InstructGPT",
+   "ChatGPT"
+  ],
+  "set": "new",
+  "reference": "InstructGPT (January 2022) and ChatGPT (November 2022).",
+  "type": "fact"
+ },
+ {
+  "question": "Why does batch normalization help training, according to newer research?",
+  "article": "Batch normalization",
+  "answer": "However, newer research suggests it does not fix this shift but instead smooths the objective function",
+  "key": [],
+  "set": "explain",
+  "reference": "It was first thought to reduce internal covariate shift, but newer research suggests it does not fix that shift; instead it makes the objective function smoother (smoother parameter space and gradients), which improves training.",
+  "type": "explain"
+ },
+ {
+  "question": "How do support vector machines handle data that a straight line can't separate?",
+  "article": "Support vector machine",
+  "answer": "Thus, SVMs use the kernel trick to implicitly map their inputs into high-dimensional feature spaces, where linear classification can be performed.",
+  "key": [],
+  "set": "explain",
+  "reference": "They use the kernel trick: inputs are implicitly mapped into a high-dimensional feature space, where a linear (maximum-margin) separation is possible.",
+  "type": "explain"
+ },
+ {
+  "question": "What parts make up an LSTM unit, and what do they do?",
+  "article": "Long short-term memory",
+  "answer": "An LSTM unit is typically composed of a cell and three gates: a forget gate, an input gate and an output gate.",
+  "key": [],
+  "set": "explain",
+  "reference": "A cell that remembers values over time, and three gates (forget, input and output) that control the flow of information into and out of the cell.",
+  "type": "explain"
+ },
+ {
+  "question": "Does retrieval-augmented generation stop language models from making things up?",
+  "article": "Retrieval-augmented generation",
+  "answer": "RAG does not prevent hallucinations in LLMs.",
+  "key": [],
+  "set": "explain",
+  "reference": "No. RAG can reduce factual errors, but it does not prevent hallucinations.",
+  "type": "explain"
+ },
+ {
+  "question": "How does a random forest build its many different trees?",
+  "article": "Random forest",
+  "answer": "The training algorithm for random forests applies the general technique of bootstrap aggregating, or bagging, to tree learners.",
+  "key": [],
+  "set": "explain",
+  "reference": "With bagging (bootstrap aggregating): each tree is trained on a random sample of the training data drawn with replacement, and a random subset of features is considered at each split; the trees' predictions are then averaged or voted.",
+  "type": "explain"
+ },
+ {
+  "question": "What is the difference between supervised and unsupervised learning?",
+  "article": "Unsupervised learning",
+  "answer": "Unsupervised learning is a framework in machine learning where, in contrast to supervised learning, algorithms learn patterns exclusively from unlabeled data.",
+  "key": [],
+  "set": "explain",
+  "reference": "Supervised learning trains on labelled data, where each input comes with the correct output; unsupervised learning finds patterns in unlabelled data only.",
+  "type": "explain"
+ },
+ {
+  "question": "Which techniques reduce overfitting?",
+  "article": "Overfitting",
+  "answer": "To lessen the chance or amount of overfitting, several techniques are available (e.g., model comparison, cross-validation, regularization, early stopping, pruning, Bayesian priors, or dropout).",
+  "key": [],
+  "set": "explain",
+  "reference": "For example model comparison, cross-validation, regularization, early stopping, pruning, Bayesian priors and dropout.",
+  "type": "explain"
+ },
+ {
+  "question": "What is transfer learning? Give an example.",
+  "article": "Transfer learning",
+  "answer": "For example, for image classification, knowledge gained while learning to recognize cars could be applied when trying to recognize trucks.",
+  "key": [],
+  "set": "explain",
+  "reference": "Re-using knowledge learned on one task to improve performance on a related task; for example, knowledge from recognising cars used to recognise trucks.",
+  "type": "explain"
+ },
+ {
+  "question": "What kind of models does gradient boosting combine?",
+  "article": "Gradient boosting",
+  "answer": "It gives a prediction model in the form of an ensemble of weak prediction models",
+  "key": [],
+  "set": "explain",
+  "reference": "An ensemble of weak prediction models, typically simple decision trees (giving gradient-boosted trees).",
+  "type": "explain"
+ },
+ {
+  "question": "In scaled dot-product attention, how are the attention weights computed?",
+  "article": "Attention (machine learning)",
+  "answer": "the softmax function is applied independently to every row of its argument",
+  "key": [],
+  "set": "explain",
+  "reference": "Queries are multiplied with the transposed keys (and scaled); a softmax over each row turns these scores into weights, which are used to combine the values.",
+  "type": "explain"
+ }
+]
