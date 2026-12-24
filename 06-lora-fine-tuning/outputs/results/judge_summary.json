@@ -1,0 +1,12 @@
+{
+ "base": {
+  "correct_score": 56.7,
+  "faithful": 73.3,
+  "concise": 100.0
+ },
+ "finetuned": {
+  "correct_score": 90.0,
+  "faithful": 93.3,
+  "concise": 100.0
+ }
+}

@@ -1,0 +1,301 @@
+id,question,truth,prediction
+56ddde6b9a695914005b9628,In what country is Normandy located?,France,France
+56ddde6b9a695914005b9629,When were the Normans in Normandy?,10th and 11th centuries,10th and 11th centuries
+56ddde6b9a695914005b962a,From which countries did the Norse originate?,"Denmark, Iceland and Norway","Denmark, Iceland, Norway"
+56ddde6b9a695914005b962b,Who was the Norse leader?,Rollo,Rollo
+56ddde6b9a695914005b962c,What century did the Normans first gain their separate identity?,10th century,10th
+5ad39d53604f3c001a3fe8d1,Who gave their name to Normandy in the 1000's and 1100's,,Normans
+5ad39d53604f3c001a3fe8d2,What is France a region of?,,France is a region of West Francia.
+5ad39d53604f3c001a3fe8d3,Who did King Charles III swear fealty to?,,Rollo
+5ad39d53604f3c001a3fe8d4,When did the Frankish identity emerge?,,I don't know
+56dddf4066d3e219004dad5f,Who was the duke in the battle of Hastings?,William the Conqueror,William the Conqueror
+56dddf4066d3e219004dad60,Who ruled the duchy of Normandy,Richard I,Richard I of Normandy
+56dddf4066d3e219004dad61,What religion were the Normans,Catholic,Catholic orthodoxy
+5ad3a266604f3c001a3fea27,What type of major impact did the Norman dynasty have on modern Europe?,,military
+5ad3a266604f3c001a3fea28,Who was famed for their Christian spirit?,,Richard I of Normandy
+5ad3a266604f3c001a3fea29,Who assimilted the Roman language?,,Normans
+5ad3a266604f3c001a3fea2a,Who ruled the country of Normandy?,,Richard I of Normandy
+5ad3a266604f3c001a3fea2b,What principality did William the conquerer found?,,Antioch
+56dde0379a695914005b9636,What is the original meaning of the word Norman?,Viking,Norseman
+56dde0379a695914005b9637,When was the Latin version of the word Norman first recorded?,9th century,9th century
+5ad3ab70604f3c001a3feb89,What name comes from the English words Normans/Normanz?,,Normans
+5ad3ab70604f3c001a3feb8a,When was the French version of the word Norman first recorded?,,9th century
+56dde0ba66d3e219004dad75,When was the Duchy of Normandy founded?,911,911
+56dde0ba66d3e219004dad76,Who did Rollo sign the treaty of Saint-Clair-sur-Epte with?,King Charles III,Rollo
+56dde0ba66d3e219004dad77,What river originally bounded the Duchy,Seine,Epte
+5ad3ad61604f3c001a3fec0d,when did Nors encampments ivolve into destructive incursions?,,10th century
+5ad3ad61604f3c001a3fec0e,What treaty was established in the 9th century?,,treaty of Saint-Clair-sur-Epte
+5ad3ad61604f3c001a3fec0f,Who established a treaty with King Charles the third of France?,,Rollo
+5ad3ad61604f3c001a3fec10,What did the French promises to protect Rollo and his men from?,,Viking incursions
+56dde1d966d3e219004dad8d,Who upon arriving gave the original viking settlers a common identity?,Rollo,Norse–Gaels
+5ad3ae14604f3c001a3fec39,When did Rollo begin to arrive in Normandy?,,880s
+56e16182e3433e1400422e2a,What is the term for a task that generally lends itself to being solved by a computer?,computational problems,task
+5ad5316b5b96ef001a10ab72,What is computational complexity principle?,,classifying computational problems according to their inherent difficulty
+5ad5316b5b96ef001a10ab73,What branch of theoretical computer class deals with broadly classifying computational problems by difficulty and class of relationship?,,Computational complexity theory
+5ad5316b5b96ef001a10ab74,What is understood to be a task that is in principle not amendable to being solved by a computer?,,I don't know
+5ad5316b5b96ef001a10ab75, What cannot be solved by mechanical application of mathematical steps?,,I don't know
+5ad5316b5b96ef001a10ab76,What is a manual application of mathematical steps?,,algorithm
+56e16839cd28a01900c67887,What measure of a computational problem broadly defines the inherent difficulty of the solution?,if its solution requires significant resources,resources
+56e16839cd28a01900c67888,What method is used to intuitively assess or quantify the amount of resources required to solve a computational problem?,mathematical models of computation,time and storage
+56e16839cd28a01900c67889,What are two basic primary resources used to guage complexity?,time and storage,time and storage
+56e16839cd28a01900c6788a,What unit is measured to determine circuit complexity?,number of gates in a circuit,gates
+56e16839cd28a01900c6788b,What practical role does defining the complexity of problems play in everyday computing?,determine the practical limits on what computers can and cannot do,I don't know
+5ad532575b96ef001a10ab7c,What measure of computational problem broadly defines the inherent simplicity of the solution?,,time
+5ad532575b96ef001a10ab7d,What method is not used to intuitively assess or quantify the amount of resources required to solve a computational problem??,,communication
+5ad532575b96ef001a10ab7e,What are three basic primary resources used to gauge complexity?,,"time, storage, and communication"
+5ad532575b96ef001a10ab7f,What unit is measured to determine circuit simplicity?,,gates
+5ad532575b96ef001a10ab80,What number is used in perpendicular computing?,,gates
+56e17644e3433e1400422f40,What two fields of theoretical computer science closely mirror computational complexity theory?,analysis of algorithms and computability theory,analysis of algorithms
+56e17644e3433e1400422f41,What field of computer science analyzes the resource requirements of a specific algorithm isolated unto itself within a given problem?,analysis of algorithms,analysis of algorithms
+56e17644e3433e1400422f42,What field of computer science analyzes all possible algorithms in aggregate to determine the resource requirements needed to solve to a given problem?  ,computational complexity theory,computational complexity
+56e17644e3433e1400422f43,What field of computer science is primarily concerned with determining the likelihood of whether or not a problem can ultimately be solved using algorithms?,computability theory,computability theory
+5ad5344b5b96ef001a10ab86,What are two fields of theoretical computer science that closely mirror computational simplicity theory?,,analysis of algorithms and computability theory
+5ad5344b5b96ef001a10ab87,What is not the key distinction between analysis of algorithms and computational complexity theory?,,computability theory
+5ad5344b5b96ef001a10ab88,What is the process of analyzing the amount of resources needed by a particular algorithm to solve a hypothesis?,,analysis of algorithms
+5ad5344b5b96ef001a10ab89,What is the process that asks a more specific question about all possible algorithms that could not be used to solve the same problem?,,computational complexity
+5ad5344b5b96ef001a10ab8a,What process classifies problems that can and cannot be solved with approximately unlimited resources?,,computational complexity
+56e17a7ccd28a01900c679a1,What is the name given to the input string of a computational problem?,problem instance,instance
+56e17a7ccd28a01900c679a2,"In computational complexity theory, what is the term given to describe the baseline abstract question needing to be solved? ",the problem,problem
+56e17a7ccd28a01900c679a3,Is a problem instance typically characterized as abstract or concrete?,concrete,concrete
+56e17a7ccd28a01900c679a4,What is another name for any given measure of input associated with a problem?,instances,instance
+56e17a7ccd28a01900c679a5,What is the general term used to describe the output to any given input in a problem instance?,solution,solution
+57105da9a58dae1900cd69a1,What treaty ended the Wars of Religion?,the Edict of Nantes,Edict of Nantes
+57105da9a58dae1900cd69a2,What did this agreement do?,"granted the Huguenots substantial religious, political and military autonomy","granted the Huguenots substantial religious, political and military autonomy"
+5ad23fded7d075001a4288fc,When did the Huguenot movement start?,,1562
+5ad23fded7d075001a4288fd,Where were French Catholics concentrated in France?,,southern and central parts of France
+5ad23fded7d075001a4288fe,Who initially started the Wars of Religion?,,Catholic hostility
+5ad23fded7d075001a4288ff,How many Huguenots were there in 1598?,,I don't know
+5ad23fded7d075001a428900,How many French Catholics were there in 1598?,,I don't know
+57106185b654c5140001f8db,The term Huguenot was originally meant to confer?,derision,I don't know
+57106185b654c5140001f8dc,The term may be related to what politician from Switzerland?,Besançon Hugues,Besançon Hugues
+57106185b654c5140001f8dd,What Swiss city was the center of the Calvinist movement?,Geneva,Geneva
+57106185b654c5140001f8de,What name was given to the plot to usurp power from the French House of Guise?,Amboise plot,Amboise plot
+57106185b654c5140001f8df,When did this attempt take place?,1560,1560
+5ad241c7d7d075001a428978,In what year was Swiss politician Besancon Hugues born?,,1532
+5ad241c7d7d075001a428979,What does Huisgenoten translate to in French?,,Confederates
+5ad241c7d7d075001a42897a,Which city was John Calvin born in?,,I don't know
+5ad241c7d7d075001a42897b,What religion was John Calvin?,,Reformed
+5ad241c7d7d075001a42897c,In what year did the House of Guise gain influence?,,1560
+57106644b654c5140001f8e5,What helped spread Protestantism in France?,availability of the Bible in vernacular languages,Bible in vernacular languages
+57106644b654c5140001f8e6,When did the first French language bible appear?,Around 1294,1487
+57106644b654c5140001f8e7,Who translated this version of the scriptures?,Guyard de Moulin,Guyard de Moulin
+57106644b654c5140001f8e8,"An illustrated, paraphrased version of this appeared when?",1487,1487
+57106644b654c5140001f8e9,Jean De Rely's illustrated French-language scriptures were first published in what city?,Paris,Paris
+5ad243abd7d075001a428a10,In what year did the Protestant Reformation arrive in France?,,1487
+5ad243abd7d075001a428a11,In what country did the Protestant Reformation get its start?,,France
+5ad243abd7d075001a428a12,In what year did the Reformed church of France get established?,,1487
+5ad243abd7d075001a428a13,Where was the Roman Catholic Priest Guyard de Moulin from?,,France
+5ad243abd7d075001a428a14,Where was Jean de Rely from?,,France
+57106d2fb654c5140001f8ef,What were the towns granted to the Huguenots in 1598 collectively called?,villes de sûreté,villes de sûreté
+57106d2fb654c5140001f8f0,What was the most important of these cities or towns?,Montpellier,Montpellier
+57106d2fb654c5140001f8f1,France laid siege to Montpellier in what year?,1622,1622
+5a679f83f038b7001ab0c365,How many people protested the school assimilation program in Malaysia?,,I don't know
+5a679f83f038b7001ab0c366,What happened to schools after Chinese independence in 1957?,,National Type schools
+5a679f83f038b7001ab0c367,What type of schools would they have in China as a compromise after Chinese independence?,,National Type schools
+5a679f83f038b7001ab0c368,Who did the lands belong to in China after the school compromise?,,schools
+57274e145951b619008f87e7,What is a term for schools that receive government assistance?,aided,aided
+57274e145951b619008f87e8,How are 'un-aided' schools different from 'aided' schools?,fully funded by private parties,Un-aided schools are fully funded by private parties.
+57274e145951b619008f87e9,Where is Galaxy Public School located?,Kathmandu,Kathmandu
+57274e145951b619008f87ea,"In Nepalese private schools, what is the primary language of instruction?",English,Nepali
+57274e145951b619008f87eb,"In addition to English, what language is also often taught in Nepalese private schools?",Nepali,Nepali
+5a67a1e3f038b7001ab0c388,What type of familiy sends their children to preschool?,,middle-class families
+5a67a1e3f038b7001ab0c389,What is the standard of living for most families in Kathmandu?,,I don't know
+5a67a1e3f038b7001ab0c38a,What name is typically associated with preschool?,,Neighborhood nursery schools
+5a67a1e3f038b7001ab0c38b,What are boarding schools that teach English called?,,Public School
+5a67a1e3f038b7001ab0c38c,What group fully funds preschool?,,private parties
+57274eca5951b619008f87ff,How many private schools existed in New Zealand in April 2014?,88,88
+57274eca5951b619008f8800,"In April 2014, how many New Zealand students attended private schools?","28,000","28,000"
+57274eca5951b619008f8801,What percentage of New Zealand students attended private schools in April 2014?,3.7,3.7%
+57274eca5951b619008f8802,What religion's schools were integrated into New Zealand public schools between 1979 and 1984?,Catholic,Catholic
+57274eca5951b619008f8803,"What city, along with Hamilton, Wellington and Christchurch, is one of the largest in New Zealand?",Auckland,Auckland
+5a67a2c7f038b7001ab0c3a2,"As of 1970, how many private schools were in New Zealand?",,I don't know
+5a67a2c7f038b7001ab0c3a3,How many private school students were there in 1979?,,I don't know
+5a67a2c7f038b7001ab0c3a4,How much of the student population went to private schools in 1984?,,3.7%
+5a67a2c7f038b7001ab0c3a5,What has happened to private school numbers since 2014?,,I don't know
+5a67a2c7f038b7001ab0c3a6,Why have private schools been in decline since 2014?,,I don't know
+57274f49f1498d1400e8f61e,What denomination is the Diocesan School for Girls in Auckland affiliated with?,Anglican,Anglican
+57274f49f1498d1400e8f61f,Where is Samuel Marsden Collegiate School located?,Wellington,Wellington
+57274f49f1498d1400e8f620,What denomination is associated with Saint Kentigern College?,Presbyterian,Presbyterian
+57274f49f1498d1400e8f621,In what city is Rangi Ruru Girls' School?,Christchurch,Christchurch
+57274f49f1498d1400e8f622,What group operates St Dominic's College in Wanganui?,Society of St Pius X,Society of St Pius X
+5a67a492f038b7001ab0c3c4,How is St Andrew's College run?,,Presbyterian
+572a0bf96aef051400155205,How many classes of immune hypersensitivity are there?,four classes (Type I – IV),Four
+572a0bf96aef051400155206,What type of hypersensitivity is associated with allergies?,Type I,Type I
+572a0bf96aef051400155207,What is the chemical that mediates Type 1 hypersensitivity?,IgE,IgE
+572a0bf96aef051400155208,Antibody-dependent hypersensitivity belongs to what class of hypersensitivity?,Type II hypersensitivity,Type II
+5ad4dd325b96ef001a10a4a8,What is an immune response that heals the body's own tissues?,,I don't know
+5ad4dd325b96ef001a10a4a9,What is divided into five classes?,,I don't know
+5ad4dd325b96ef001a10a4aa,What is not a symptom of type I hypersensitivity?,,I don't know
+5ad4dd325b96ef001a10a4ab,What type of hypersensitivity takes between two and three weeks to develop?,,Type IV
+5ad4dd325b96ef001a10a4ac,What occurs when antibodies will not bind to the patient's cells?,,I don't know
+572a0ce11d046914007796fd,What is the process by which pathogens evade the immune system by hiding inside the host cells called?,intracellular pathogenesis,intracellular pathogenesis
+572a0ce11d046914007796fe,What food bacteria is an example of intracellular pathogenesis?,Salmonella,Salmonella
+572a0ce11d046914007796ff,What is the eukaryotic parasite responsible for malaria known as?,Plasmodium falciparum,Plasmodium falciparum
+572a0ce11d04691400779700,What bacteria lives inside a protective capsule that serves to prevent cell lysis?,Mycobacterium tuberculosis,Mycobacterium tuberculosis
+572a0ce11d04691400779701,What protein does Staphylococcus aureus produce to make antibodies ineffective?,protein A,protein A
+5ad4f7895b96ef001a10a7f0,What strategy is used by pathogens to encounter the innate immune system?,,intracellular pathogenesis
+5ad4f7895b96ef001a10a7f1,What is it called when a pathogen spends most of its lifecycle outside of host cells? ,,I don't know
+5ad4f7895b96ef001a10a7f2,"Where does a pathogen come in direct contact with immune cells, antibodies and complement?",,I don't know
+5ad4f7895b96ef001a10a7f3,What secretes pathogens that enhance the host's immune response?,,I don't know
+5ad4f7895b96ef001a10a7f4,What do bacterial surface proteins not bind to?,,antibodies
+572a0e4b6aef051400155214,What is the process by which the adaptive immune system is evaded by the chainging of non-essential epitopes called?,antigenic variation,antigenic variation
+572a0e4b6aef051400155215,What is an example of a virus that uses antigenic variation?,HIV,HIV
+572a0e4b6aef051400155216,What is an example of a parasite that used the antigenic variation strategy to evade destruction?,Trypanosoma brucei,HIV
+572a0e4b6aef051400155217,What compounds can be masked with the molecules of the host cell in order for a virus to evade detection?,antigens,proteins
+5ad4f8255b96ef001a10a80e,What are the less complex mechanisms used to do?,,evade
+5ad4f8255b96ef001a10a80f,What is the most complex way to avoid the adaptive immune system?,,I don't know
+5ad4f8255b96ef001a10a810,What is a pathogen that does not use antigenic variation?,,Trypanosoma brucei
+5ad4f8255b96ef001a10a811,What does not explain the failure of vaccines directed at the HIV virus?,,I don't know
+5ad4f8255b96ef001a10a812,What is a parasite that always uses the same surface protein?,,Trypanosoma brucei
+572a0f073f37b3190047867f,What is the process by which the immune system identifies tumors called?,immune surveillance,immune surveillance
+572a0f073f37b31900478680,What is the virus in humans that causes cervical cancer?,human papillomavirus,human papillomavirus
+5730042804bcaa1900d77013,What country did the Rhine continue to rise during the holocene?,Netherlands,Netherlands
+5730042804bcaa1900d77014,When did the formation of the Holocene Rhine-Meuse delta begin?,"8,000 years ago","~8,000 years ago"
+5ad2a58bd7d075001a429dcc,When did the Holocene end?,,I don't know
+5ad2a58bd7d075001a429dcd,When did the Holocene Rhine-Meuse delta stop forming?,,I don't know
+5ad2a58bd7d075001a429dce,When was the Peel Boundary Fault discovered?,,I don't know
+5ad2a58bd7d075001a429dcf,When did the Netherlands begin to occupy the Late-Glacial valley?,,"~11,700 years ago"
+57300580b2c2fd140056874d,When have humans started impacting the delta?,3000 yr BP,Roman times
+57300580b2c2fd140056874e,What increased in the Rhine because of the land clearance in the upland areas?,sediment load,sediment load
+57300580b2c2fd140056874f,What has increased sediment and delta growth also produced in the Rhine?,increased flooding and sedimentation,floodings
+57300580b2c2fd1400568750,How many avulsions have occurred in the past 6000 yeas?,80,80
+57300580b2c2fd1400568751,When did embankment of the major Rhine distributaries take palce?,11–13th century,11–13th century AD
+5ad2a71ad7d075001a429e02,How long have humans been impacting the delta for?,,~3000 yr BP
+5ad2a71ad7d075001a429e03,How many years has Bronze Age agriculture gone on for?,,3000
+5ad2a71ad7d075001a429e04,How many upland areas are in central Germany?,,I don't know
+5ad2a71ad7d075001a429e05,How long did peat mining from the Roman times last for?,,1000 years
+5ad2a71ad7d075001a429e06,What centuries did the Roman times take place within?,,11–13th
+5730069004bcaa1900d7702d,Where do the branches Waal and Nederrijn-Lek discharge to?,North Sea,North Sea
+5730069004bcaa1900d7702e,What do the Waal and the Nederrijn-Lek discharge throguh?,Meuse estuary,North Sea
+5730069004bcaa1900d7702f,Where does the Ijssel branch flow?,IJsselmeer,North and enters the IJsselmeer
+5730069004bcaa1900d77030,What did the Zuider Zee brackish lagoon change into?,freshwater lake,Ijsselmeer
+5730069004bcaa1900d77031,How many branches does the Rhine branch into?,three,3
+5ad2a901d7d075001a429e28,Where does the North Sea discharge into?,,North Sea
+5ad2a901d7d075001a429e29,When was the Zuider Zee brackish lagoon discovered?,,I don't know
+5ad2a901d7d075001a429e2a,What year did they stop digging the Pannerdens canal?,,1932
+5ad2a901d7d075001a429e2b,How many branches does the Zuider Zee brackish lagoon have?,,I don't know
+5ad2a901d7d075001a429e2c,In what century did the North Sea discharge into the Nederrijn river?,,20th
+57300761947a6a140053cf9a,When was the Rhine first discovered?,1st century BC,I don't know
+57300761947a6a140053cf9b,The Rhine first formed a boundary between Gaul and what else?,Germania,Germania
+57300761947a6a140053cf9c,Since when was the Rhine part of the areal of Hallstatt culture?,6th century BC,6th century BC
+57300761947a6a140053cf9d,Who first wrote about the Rhine's discovery and border?,Maurus Servius Honoratus,Herodotus
+5ad02cfc77cf76001a686ce2,Which parliament has seating arranged in a straight line?,,I don't know
+5ad02cfc77cf76001a686ce3,There re 231 seats in which chamber?,,I don't know
+5ad02cfc77cf76001a686ce4,The Solicitor Official of Scotland has a seat in which chamber?,,debating chamber
+5ad02cfc77cf76001a686ce5,"The Second Minister, Scottish cabinet ministers and whom sit in the front row in the debating chamber?",,First Minister
+5ad02cfc77cf76001a686ce6,The smallest party in Parliament sits in the middle of what?,,I don't know
+572fbf21a23a5019007fc937,What is the parliamentary mace made of?,silver,silver
+572fbf21a23a5019007fc938,Where does the gold in the parliamentary mace come from?,Scottish rivers,Scottish rivers
+572fbf21a23a5019007fc939,What words are inscribed on the mace of parliament?,"Wisdom, Compassion, Justice and Integrity","Wisdom, Compassion, Justice and Integrity"
+572fbf21a23a5019007fc93a,Who presented the mac to the Scottish Parliament when it was initially opened?,the Queen,Queen
+572fbf21a23a5019007fc93b,What is the mace displayed in?,a glass case suspended from the lid,glass case
+5ad02de677cf76001a686d1e,What is inlaid with gold panned from French rivers?,,I don't know
+5ad02de677cf76001a686d1f,The words There shall be a Scottish Parliament is inscribed around the foot of the what?,,foot of the mace
+5ad02de677cf76001a686d20,What was presented to the Scottish Parliament by the Queen in 1989?,,I don't know
+5ad02de677cf76001a686d21,What symbolizes that a partial meeting of Parliament is taking place?,,Glass case
+5ad02de677cf76001a686d22,"The words Wisdom, Compassion, Justice, and Integration are inscribed on what?",,mace
+572fbfa504bcaa1900d76c73,Which month is the first in the year Parliament takes a two week vacation?,April,April
+572fbfa504bcaa1900d76c74,Where do plenary meetings take place?,debating chamber,Debating chamber
+572fbfa504bcaa1900d76c75,Who are debates and meetings open to?,the public,public
+572fbfa504bcaa1900d76c76,How much does it cost to gain entry to a parliament meeting?,free,Free
+572fbfa504bcaa1900d76c77,What contains a nearly verbatim of parliamentary debates?,the Official Report,Official Report
+5ad02e6777cf76001a686d44,"What typically sits Tuesdays, Wednesdays, and Fridays?",,Fridays
+5ad02e6777cf76001a686d45,Parliament typically sits from February to late what?,,June
+5ad02e6777cf76001a686d46,Plenary meetings in the debating chamber usually take place on Tuesday afternoons from 1pm to what?,,6 pm
+5ad02e6777cf76001a686d47,What meetings are closed to the public?,,I don't know
+5ad02e6777cf76001a686d48,What debates are closed to the public?,,I don't know
+572fc043a23a5019007fc95d,What day of the week does the Time for Reflection take place?,Wednesdays,Wednesday
+572fc043a23a5019007fc95e,How long might a speaker address the members during the Time of Reflection?,up to four minutes,four minutes
+572fc043a23a5019007fc95f,"Because speakers are drawn from across Scotland, what do the represent the balance of?",religious beliefs,religious beliefs
+572fc043a23a5019007fc960,Who decides who gets to address the members of Parliament to share their thoughts on issues of faith?,Presiding Officer,The Presiding Officer
+572fc043a23a5019007fc961,What can faith groups ask the Presiding Officer to do for them?,nominate speakers,nominate speakers
+5acff3b377cf76001a6865fb, imperialism often unites countries by using which technique?,,othering
+5acff3b377cf76001a6865fc," Informal imperialism is still dominant; however, more what?",,powerful
+57306797396df919000960ee,A forced trade agreement between two countries would be an example of what?,"""informal"" imperialism",=formal
+57306797396df919000960ef,"colonial rule, or physical occupation of a territory is an example of what kind of imperialism?","""formal""",formal
+57306797396df919000960f0,Some have generalized the meaning of the word imperialism down to general-purpose what?,aggressiveness,aggressiveness
+57306797396df919000960f1,"Which is more costly, formal, or informal imperialism?",informal,formal
+57306797396df919000960f2,What subtle tool can be used in an informal imperialistic situation to expand a controlled area?,ownership of private industries,trade agreements
+5acff4b177cf76001a686614,A forced trade agreement between two countries is not an example of what?,,formal imperialism
+5acff4b177cf76001a686615,"colonial rule, or physical occupation of a territory is not an example of what kind of imperialism?",,formal
+5acff4b177cf76001a686616, Nobody has generalized the meaning of the word imperialism down to general-purpose what?,,control
+5acff4b177cf76001a686617," Which is less costly, formal, or informal imperialism?",,informal
+5acff4b177cf76001a686618,What subtle tool can not be used in an informal imperialistic situation to expand a controlled area?,,I don't know
+573081c2069b531400832133,The amount of land a country controls is its greatest what?,distinction,land
+573081c2069b531400832134,Western Imperialism divided the globe according to which theory?,the world systems theory,World systems theory
+573081c2069b531400832135,"Who suggested that imperialism was the ""highest"" form of capitalism?",Lenin,Lenin
+573081c2069b531400832136,One country's authority over a number of others would constitute the original country as what?,empires,empire
+573081c2069b531400832137,Most imperialism was carried out using which method of transport?,seaborne,sea
+5acff55577cf76001a68661e,The amount of land a country controls is its worst what?,,land
+5acff55577cf76001a68661f, Western Imperialism united the globe according to which theory?,,Geo-politics
+5acff55577cf76001a686620,"Who suggested that imperialism was the ""lowest"" form of capitalism?",,Lenin
+5acff55577cf76001a686621,One country's authority over no others would constitute the original country as what?,,core
+5acff55577cf76001a686622,No imperialism was carried out using which method of transport?,,I don't know
+573083dc2461fd1900a9ce6d,Imperialism is confused with what other term?,colonialism,colonialism
+573083dc2461fd1900a9ce6e,What does colonialism lack that imperialism has?,political focus,political focus
+573083dc2461fd1900a9ce6f,Colonialism as a policy is caused by financial and what other reasons?,ideological,ideological
+573083dc2461fd1900a9ce70,Who besides the Russians are often left out of the colonialism debat?,Ottoman,Ottomans
+573083dc2461fd1900a9ce71,Imperialism and colonialism both assert a states dominance over what?,person or group of people,people
+5acff5b077cf76001a686628,Imperialism is synonymous with what other term?,,colonialism
+5acff5b077cf76001a686629, What does colonialism and imperialism share?,,domination
+5acff5b077cf76001a68662a,Colonialism as a policy is never caused by financial and what other reasons?,,political
+5ad4f40c5b96ef001a10a774,What is the basic unit of territorial division in Warsaw?,,gmina
+5ad4f40c5b96ef001a10a775,What is the second level of territorial division in Warsaw?,,powiat
+5ad4f40c5b96ef001a10a776,In what districts are the registration numbers for boats all of the same type?,,I don't know
+5ad4f40c5b96ef001a10a777,What does a car have besides a commune?,,powiat
+5ad4f40c5b96ef001a10a778,What city has districts with no powiat entitlements?,,Kraków
+57338160d058e614000b5bf9,Who in Warsaw has the power of legislative action?,Warsaw City Council,Mayor
+57338160d058e614000b5bfa,How many members are on the Warsaw City Counil?,60,60
+57338160d058e614000b5bfb,How often are elections for the counsel held?,every four years,four years
+57338160d058e614000b5bfc,What does the City Council divide itself into?,committees,committees
+57338160d058e614000b5bfd,How many days does the Council have to override the mayor's veto?,30 days,30
+5ad4f4d95b96ef001a10a792,Who is Miasta has the power of legislative action?,,Mayor
+5ad4f4d95b96ef001a10a793,How many members are on the Miasta City Council?,,60
+5ad4f4d95b96ef001a10a794,How often are elections for the mayor held?,,four years
+5ad4f4d95b96ef001a10a795,What does the mayor's council divide itself into?,,committees
+5ad4f4d95b96ef001a10a796,How many days does the mayor have to override the Council's veto?,,30
+57338255d058e614000b5c0d,What is the mayor of Warsaw called?,President,President
+57338255d058e614000b5c0e,Who was the first Warsaw President?,Jan Andrzej Menich,Jan Andrzej Menich
+57338255d058e614000b5c0f,When did Menich serve as President?,1695–1696,1695–1696
+57338255d058e614000b5c10,Who has elected the President of Warsaw since 1990?,the City council,all of the citizens of Warsaw
+57338255d058e614000b5c11,What district of Warsaw chose the President between 1994 and 1999?,Centrum,Centrum
+5ad4f5765b96ef001a10a7a6,What is the mayor of Menich called?,,President
+5ad4f5765b96ef001a10a7a7,Who was the first Cetrum President?,,Jan Andrzej Menich
+5ad4f5765b96ef001a10a7a8,When did Centrum serve as President?,,1994–1999
+5ad4f5765b96ef001a10a7a9,Who has elected the President of Centrum since 1990?,,The district council of Centrum.
+5ad4f5765b96ef001a10a7aa,What district of Warsaw chose the President between 1990 and 1993?,,Centrum
+573382d24776f41900660c37,What is the city centre of Warsaw called in Polish?,Śródmieście,Śródmieście
+573382d24776f41900660c38,How many companies were registered in Warsaw in 2006?,"304,016","304,016"
+573382d24776f41900660c39,What was Warsaw ranked the 7th greatest of?,emerging market,emerging market
+573382d24776f41900660c3a,How much of Poland's national income does Warsaw produce?,12%,12%
+573382d24776f41900660c3b,What was the total nominal GDP of Warsaw in 2010?,191.766 billion PLN,191.766 billion PLN
+5ad5041c5b96ef001a10a9ad,How many projects does the Centre currently realize a month?,,500
+5ad5041c5b96ef001a10a9ae,What is the oldest exhibition site in Ujazdow?,,I don't know
+5ad5041c5b96ef001a10a9af,What does the Ujazdow National Gallery of Art organize exhibitions of art from?,,Polish and international artists
+5ad5041c5b96ef001a10a9b0,When is the Ujazdow Gallery Weekend held?,,I don't know
+5733a32bd058e614000b5f32,Who won the Ekstraklasa Championship in 2000?,Polonia Warsaw,Polonia Warsaw
+5733a32bd058e614000b5f33,When did Polonia Warsaw win the country's championship prior to 2000?,1946,1946
+5733a32bd058e614000b5f34,How many times has Polonia won the cup?,twice,twice
+5733a32bd058e614000b5f35,Where is Polonia's home venue located?,at Konwiktorska Street,Konwiktorska Street
+5733a32bd058e614000b5f36,Why was Polonia relegated from the country's top flight in 2013?,disastrous financial situation,disastrous financial situation
+5ad505165b96ef001a10a9f4,Who won the PZPN Championship in 2000?,,Ekstraklasa Championship
+5ad505165b96ef001a10a9f5,When did Polonia Ekstraklasa win the country's championship prior to 2000?,,1946
+5ad505165b96ef001a10a9f6,How many times has Ekstraklasa won the cup?,,twice
+5ad505165b96ef001a10a9f7,Where is Ekstraklasa's home venue located?,,Konwiktorska Street
+5ad505165b96ef001a10a9f8,Why was Ekstrakiasa relegated from the country's top flight in 2013?,,financial situation
+5733a45d4776f41900660f23,"What is polish for ""mermaid""?",syrenka,syrenka
+5733a45d4776f41900660f24,What is Warsaw's symbol?,The mermaid,mermaid
+5733a45d4776f41900660f25,How long has the imagery of the mermaid been used by Warsaw?,since at least the mid-14th century,mid-14th century
+5733a45d4776f41900660f26,When is the oldest armed seal of Warsaw from?,1390,1390
+5733a45d4776f41900660f27,What does the sea monster with a female upper body hold in its claws?,a sword,sword
+5ad5071f5b96ef001a10aa38,"What is Polish for ""female""?",,female
+5ad5071f5b96ef001a10aa39,What is Sigilium's symbol?,,Sigilium
+5ad5071f5b96ef001a10aa3a,How long has the imagery of the mermaid been used by Sigilium?,,mid-14th century
+5ad5071f5b96ef001a10aa3b,When is the oldest armed seal of Sigilium from?,,1390
+5ad5071f5b96ef001a10aa3c,What does the sea monster with an inscription on its claws?,,I don't know
+5733a560d058e614000b5f77,What did Artur Oppman give to the world?,legend,mermaid
+5733a560d058e614000b5f78,Where did two of Triton's daughters set out on a journey through?,depths of the oceans and seas,depths of the oceans and seas
+5733a560d058e614000b5f79,Where did one of Triton's daughters decide she wanted to hang out and stay?,coast of Denmark,Copenhagen
+5733a560d058e614000b5f7a,A mermaid stopped to rest on the sandy beach by what village?,Warszowa,Warszowa
+5733a560d058e614000b5f7b,What did a greedy merchant do to the mermaid?,captured,captured
+5ad507d25b96ef001a10aa4c,What did Artur Triton give to the world?,,mermaid

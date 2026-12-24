@@ -1,0 +1,6 @@
+{
+ "trainable_parameters": 17432576,
+ "total_parameters": 1738007552,
+ "training_minutes": 7.0,
+ "peak_gpu_gb": 2.28
+}

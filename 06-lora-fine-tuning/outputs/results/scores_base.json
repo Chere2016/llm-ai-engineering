@@ -1,0 +1,9 @@
+{
+ "exact_match": 50.3,
+ "f1": 52.8,
+ "f1_answerable": 78.9,
+ "refused_when_no_answer": 26.7,
+ "refused_when_answerable": 2.0,
+ "average_words": 1.9,
+ "seconds_per_answer": 0.083
+}

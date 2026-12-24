@@ -1,0 +1,43 @@
+# basic facts about the project
+[project]
+name = "lora-fine-tuning"
+version = "0.1.0"
+description = "QLoRA fine-tuning of Qwen3-1.7B to answer only from a given passage (and refuse otherwise), measured before and after, exported to GGUF for Ollama"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # the model and the fine-tuning: transformers, LoRA adapters (peft), the training loop (trl)
+    "torch>=2.6",
+    "transformers>=4.56",
+    "peft>=0.17",
+    "trl>=0.23",
+    "accelerate>=1.10",
+    # 4-bit loading of the base model (the "Q" in QLoRA)
+    "bitsandbytes>=0.47",
+    "datasets>=4.0",
+    # converting the merged model to GGUF, the file format Ollama runs
+    "gguf>=0.17",
+    "sentencepiece>=0.2",
+    # the judge from the evaluation lab, and Ollama for the exported model
+    "google-genai>=1.50",
+    "pydantic>=2.10",
+    "ollama>=0.6",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
