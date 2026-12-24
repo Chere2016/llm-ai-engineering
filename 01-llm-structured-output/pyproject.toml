@@ -1,0 +1,33 @@
+# basic facts about the project
+[project]
+name = "llm-structured-output"
+version = "0.1.0"
+description = "Reliable, structured output from LLMs: prompting, Pydantic validation with retries, streaming, and a local vs API model comparison"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # the Python client for Ollama, which runs open models on this computer
+    "ollama>=0.6",
+    # Google's official SDK for the Gemini API
+    "google-genai>=1.50",
+    # checks that the model's JSON has the right fields and types
+    "pydantic>=2.10",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

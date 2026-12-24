@@ -1,0 +1,28 @@
+# data is not shared, each lab's README explains how to get it
+data/
+
+# models and adapters are not shared, the scripts make them again
+models/
+runs/
+*.pt
+*.pth
+*.gguf
+*.safetensors
+
+# vector databases built by the scripts
+chroma/
+qdrant/
+
+# secrets: API keys live in environment variables, never in files
+.env
+*.key
+
+# python, tool and notebook leftovers
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/
+mlruns/
+mlflow.db

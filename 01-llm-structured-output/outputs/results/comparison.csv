@@ -1,0 +1,7 @@
+model,style,valid first try %,valid after retries %,sentiment accuracy %,input tokens per review,output tokens per review,median seconds per review,p95 seconds per review,"USD per 1,000 reviews",network retries
+qwen3:4b-instruct,zero-shot,100.0,100.0,96.0,194.42,34.78,0.707,0.896,0.0,0
+qwen3:4b-instruct,few-shot,100.0,100.0,96.0,325.42,26.44,0.629,0.749,0.0,0
+qwen3:4b-instruct,schema,100.0,100.0,96.0,325.42,28.06,0.675,0.83,0.0,0
+gemini-3.1-flash-lite,zero-shot,100.0,100.0,96.0,186.26,35.48,0.674,5.637,0.1,1
+gemini-3.1-flash-lite,few-shot,100.0,100.0,96.0,299.26,25.14,0.489,16.201,0.113,4
+gemini-3.1-flash-lite,schema,100.0,100.0,96.0,299.26,25.14,0.659,17.103,0.113,11
